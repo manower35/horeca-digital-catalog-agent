@@ -1,4 +1,4 @@
-# 🏨 Horeca Digital Catalog Agent
+# 🏨 HoReCa Digital Catalog Agent
 
 An AI-powered Telegram bot designed for wholesale distributors and Horeca (Hotel, Restaurant, Cafe) businesses to share their product catalogs seamlessly with customers.
 
