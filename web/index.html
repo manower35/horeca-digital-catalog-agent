@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SRI COMPANY | Horeca Digital Catalog</title>
+    <meta name="description" content="Premium Wholesale Digital Catalog for Hotels, Bakeries, Cafes and Restaurants.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo-container">
+                <i class="fas fa-hotel logo-icon"></i>
+                <h1>SRI COMPANY</h1>
+            </div>
+            <p class="subtitle">Premium Wholesale Partner for the Horeca Industry</p>
+            
+            <div class="controls">
+                <div class="search-wrapper">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="searchInput" placeholder="Search products (e.g. Basmati Rice, Oil, Yeast)...">
+                </div>
+                
+                <div class="filter-groups" id="sectorFilters">
+                    <button class="filter-btn active" data-sector="all">All Sectors</button>
+                    <button class="filter-btn" data-sector="Hotel">Hotels</button>
+                    <button class="filter-btn" data-sector="Bakery">Bakeries</button>
+                    <button class="filter-btn" data-sector="Cafe">Cafes</button>
+                    <button class="filter-btn" data-sector="Restaurant">Restaurants</button>
+                    <button class="filter-btn" data-sector="Mess">Mess/Canteen</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="product-grid" id="productGrid">
+            <!-- Products will be injected here -->
+        </div>
+    </main>
+
+    <footer style="padding: 4rem 0; text-align: center; border-top: 1px solid var(--glass-border); margin-top: 4rem;">
+        <p style="color: var(--text-muted);">© 2026 SRI COMPANY, Begum Bazar, Hyderabad.</p>
+        <div style="margin-top: 1rem; display: flex; justify-content: center; gap: 2rem;">
+            <a href="#" style="color: var(--primary); text-decoration: none;"><i class="fab fa-telegram"></i> Bot Assistant</a>
+            <a href="#" style="color: var(--primary); text-decoration: none;"><i class="fab fa-whatsapp"></i> WhatsApp Enquiry</a>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

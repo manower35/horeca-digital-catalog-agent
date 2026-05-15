@@ -1,0 +1,4083 @@
+[
+  {
+    "name": "Mutmec",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1yr5gk25FxsqThVOtfD6NSB8VrbQo_Pg8&sz=w400"
+  },
+  {
+    "name": "Double Beans",
+    "category": "Pulses & Dals",
+    "sector": "Restaurant",
+    "subSector": "Pulses",
+    "image": "https://drive.google.com/thumbnail?id=1yKuZlIAu-Q5fYQDXyivD7wJs7j5dHyPH&sz=w400"
+  },
+  {
+    "name": "Navchetan tea",
+    "category": "Tea & Coffee",
+    "sector": "Cafe",
+    "subSector": "Beverages",
+    "image": "https://drive.google.com/thumbnail?id=1z1vWY8-KP6U5iAs2BvnzWmSZxHUmlT-5&sz=w400"
+  },
+  {
+    "name": "Orid Rounds",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Pulses",
+    "image": "https://drive.google.com/thumbnail?id=1A9va54G_x1g6eB2oseGDvSQYJVl78W5k&sz=w400"
+  },
+  {
+    "name": "Tomato Ketchup",
+    "category": "Sauces & Pickles",
+    "sector": "Restaurant",
+    "subSector": "Condiments",
+    "image": "https://drive.google.com/thumbnail?id=1_bDfQ3UIGeqd5-hYcg-nO07Y7YwC_ljM&sz=w400"
+  },
+  {
+    "name": "Milky Mist Khova",
+    "category": "Dairy",
+    "sector": "Bakery",
+    "subSector": "Dairy & Cheese",
+    "image": "https://drive.google.com/thumbnail?id=1InZlheQzlJcPdFIQJUfndwDmiBV1ZXIQ&sz=w400"
+  },
+  {
+    "name": "Chana Dal 5kg",
+    "category": "Pulses & Dals",
+    "sector": "Restaurant",
+    "subSector": "Pulses",
+    "image": "https://drive.google.com/thumbnail?id=1CQMd_-7i3VG5BaHoO0rMh_9MIMHCb4kQ&sz=w400"
+  },
+  {
+    "name": "Pulses 30kg",
+    "category": "Pulses & Dals",
+    "sector": "Restaurant",
+    "subSector": "Pulses",
+    "image": "https://drive.google.com/thumbnail?id=1LI-cFnMQObK5ZhEoSwzy1dwRwwAiVMmJ&sz=w400"
+  },
+  {
+    "name": "Moong Dal 50kg",
+    "category": "Pulses & Dals",
+    "sector": "Restaurant",
+    "subSector": "Pulses",
+    "image": "https://drive.google.com/thumbnail?id=16ohoBr8FZl5SsYrZz3k1oWgNiswhssKr&sz=w400"
+  },
+  {
+    "name": "King Toor Dal 30kg",
+    "category": "Pulses & Dals",
+    "sector": "Restaurant",
+    "subSector": "Pulses",
+    "image": "https://drive.google.com/thumbnail?id=1TbUhP5GX3Vwpmw5yYsJmSnU1R7bXJHkS&sz=w400"
+  },
+  {
+    "name": "555",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "General",
+    "image": "https://drive.google.com/thumbnail?id=1baTQVgMN1ur7apxQDGTx6i09ANMqfNCx&sz=w400"
+  },
+  {
+    "name": "Fortune Chana Dal",
+    "category": "Pulses & Dals",
+    "sector": "Restaurant",
+    "subSector": "Pulses",
+    "image": "https://drive.google.com/thumbnail?id=1sW67nNU6keF_aAHIHWwQ5YF2_PxVOZ6_&sz=w400"
+  },
+  {
+    "name": "Silver Coin 30kg",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "General",
+    "image": "https://drive.google.com/thumbnail?id=1W61t4x3RhYcgV9JDBmL9yjZ6ZECqejxE&sz=w400"
+  },
+  {
+    "name": "Kasturi 30kg",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "General",
+    "image": "https://drive.google.com/thumbnail?id=1bbRccBojAbzbAdvAxGFZEHWPOIB2hAAY&sz=w400"
+  },
+  {
+    "name": "Sooji 50kg",
+    "category": "Rice & Flour",
+    "sector": "Bakery",
+    "subSector": "Flour & Grains",
+    "image": "https://drive.google.com/thumbnail?id=1A6UB5THlkayoUZWT4bkalM56BEvvAE_m&sz=w400"
+  },
+  {
+    "name": "Kalasam",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "General",
+    "image": "https://drive.google.com/thumbnail?id=1VMOeoPDDlOAaX56d3n0khmCNMQRRTWHs&sz=w400"
+  },
+  {
+    "name": "Lasagne",
+    "category": "Pasta & Noodles",
+    "sector": "Restaurant",
+    "subSector": "Pasta",
+    "image": "https://drive.google.com/thumbnail?id=1Bi8KY1-M9126MWNPmCUrLoZfiKfIaH1Z&sz=w400"
+  },
+  {
+    "name": "Asafoetida yellow 99Powder",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1T5C-0GGT-JReK2hQUVH9neLsjPA5mzp8&sz=w400"
+  },
+  {
+    "name": "Punjab Masala Papad",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Snacks & Appetizers",
+    "image": "https://drive.google.com/thumbnail?id=1F1n9pPP7U_ZtR4jL4DwOs0adPpXy5Tqs&sz=w400"
+  },
+  {
+    "name": "Ache Sambhar Powder",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1XrttMDOJMG9ugNwaNlkEN_QpB2e2W8le&sz=w400"
+  },
+  {
+    "name": "Corinder Powder",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1A9GX2Zz1tFGwDundW7L4Y_y3D_VrATlU&sz=w400"
+  },
+  {
+    "name": "Coffee",
+    "category": "Tea & Coffee",
+    "sector": "Cafe",
+    "subSector": "Beverages",
+    "image": "https://drive.google.com/thumbnail?id=1gE3zz1Sy7veq8fekRnk0plAD8nxXV6Bo&sz=w400"
+  },
+  {
+    "name": "Coffee Sugar",
+    "category": "Tea & Coffee",
+    "sector": "Cafe",
+    "subSector": "Sweeteners",
+    "image": "https://drive.google.com/thumbnail?id=1cp56PdVSU8grY5j4Z9tQIATZuZcg1UsF&sz=w400"
+  },
+  {
+    "name": "365 Suji",
+    "category": "Rice & Flour",
+    "sector": "Bakery",
+    "subSector": "Flour & Grains",
+    "image": "https://drive.google.com/thumbnail?id=1EzTaHkhItcPKpj1pKNVS5MZWGh-yXal4&sz=w400"
+  },
+  {
+    "name": "Raw Chai Seed",
+    "category": "Tea & Coffee",
+    "sector": "Cafe",
+    "subSector": "Seeds",
+    "image": "https://drive.google.com/thumbnail?id=127S0739MWF1GAw0l3-SILHTVMFJaUvZp&sz=w400"
+  },
+  {
+    "name": "Chironji Seeds",
+    "category": "Dry Fruits & Nuts",
+    "sector": "Bakery",
+    "subSector": "Seeds",
+    "image": "https://drive.google.com/thumbnail?id=1MT9LHoifFZ1XH2JcIiUU6P_fjje6LH0T&sz=w400"
+  },
+  {
+    "name": "Triangular Samosa Padpad",
+    "category": "Snacks & Papad",
+    "sector": "Restaurant",
+    "subSector": "Ready-to-Cook",
+    "image": "https://drive.google.com/thumbnail?id=1GmeSW7IzZeccDe36Dp3rodB0jgzZprRY&sz=w400"
+  },
+  {
+    "name": "Popcorn Makka",
+    "category": "Snacks & Papad",
+    "sector": "Cafe",
+    "subSector": "Snacks & Appetizers",
+    "image": "https://drive.google.com/thumbnail?id=1xaEHFpirszDMnWNeYv1NAE38f79B4UtG&sz=w400"
+  },
+  {
+    "name": "S Mong Spl",
+    "category": "Pulses & Dals",
+    "sector": "Restaurant",
+    "subSector": "Pulses",
+    "image": "https://drive.google.com/thumbnail?id=1MUMovKtlhLK4u3j0FGuFgfEtkMljBd3G&sz=w400"
+  },
+  {
+    "name": "Wheat Rava",
+    "category": "Rice & Flour",
+    "sector": "Bakery",
+    "subSector": "Flour & Grains",
+    "image": "https://drive.google.com/thumbnail?id=17VvibgQ5KE8KpefYiruMcx2OFSImuAxE&sz=w400"
+  },
+  {
+    "name": "Khas Khas",
+    "category": "Spices & Masalas",
+    "sector": "Bakery",
+    "subSector": "Seeds",
+    "image": "https://drive.google.com/thumbnail?id=1iWRajlKB1PlMratfB73Mq4iKnXWMAhaO&sz=w400"
+  },
+  {
+    "name": "Dried Ginger Tools",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1vgQYJhMpKZNbaaYMf7ztZa1JqhZ5-z1_&sz=w400"
+  },
+  {
+    "name": "Sugar",
+    "category": "Sugar & Salt",
+    "sector": "Restaurant",
+    "subSector": "Sweeteners",
+    "image": "https://drive.google.com/thumbnail?id=1atIO8LEA8YuvdKJcf-SwDAzI9JeLrdXt&sz=w400"
+  },
+  {
+    "name": "Hazel Nuts",
+    "category": "Dry Fruits & Nuts",
+    "sector": "Bakery",
+    "subSector": "Nuts",
+    "image": "https://drive.google.com/thumbnail?id=1vPWr7D-TIOFOIg3b9QRKFV35YZMIWbUj&sz=w400"
+  },
+  {
+    "name": "Makhana",
+    "category": "Dry Fruits & Nuts",
+    "sector": "Cafe",
+    "subSector": "Dry Fruits",
+    "image": "https://drive.google.com/thumbnail?id=1O-spebzcM7jR2Chpgg1CHar0xIR-ZRL_&sz=w400"
+  },
+  {
+    "name": "Kiwi Slice",
+    "category": "Others",
+    "sector": "Bakery",
+    "subSector": "Dry Fruits",
+    "image": "https://drive.google.com/thumbnail?id=1WzB1E7hfl8xohg9AtKXXcOt1-fZ8CCzY&sz=w400"
+  },
+  {
+    "name": "Roseberry",
+    "category": "Beverages & Syrups",
+    "sector": "Bakery",
+    "subSector": "Flavorings",
+    "image": "https://drive.google.com/thumbnail?id=1a-aKQIkQjvWiDmoEFs-Sllg7v_9vbQXM&sz=w400"
+  },
+  {
+    "name": "Tutty Fruity R L",
+    "category": "Dry Fruits & Nuts",
+    "sector": "Bakery",
+    "subSector": "Bakery & Confectionery Ingredients",
+    "image": "https://drive.google.com/thumbnail?id=1qjtWOYo6n9zNcTxBpz0jHW32ZOCjWABb&sz=w400"
+  },
+  {
+    "name": "Amul Mozrella",
+    "category": "Dairy",
+    "sector": "Restaurant",
+    "subSector": "Dairy & Cheese",
+    "image": "https://drive.google.com/thumbnail?id=18FmcRhvAV6r6oTk8rjE-MSu7C5JRV3DA&sz=w400"
+  },
+  {
+    "name": "Keer",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Dessert Ingredients",
+    "image": "https://drive.google.com/thumbnail?id=1D3OEnAhxZrAv_EsVWnuxMdD6_BQDMx8K&sz=w400"
+  },
+  {
+    "name": "Wheel Fryums",
+    "category": "Snacks & Papad",
+    "sector": "Canteen",
+    "subSector": "Snacks & Appetizers",
+    "image": "https://drive.google.com/thumbnail?id=1BYFRYRZPwd5N492fUXonyDyO9zCy3u08&sz=w400"
+  },
+  {
+    "name": "Cholocate Chips",
+    "category": "Baking",
+    "sector": "Bakery",
+    "subSector": "Bakery & Confectionery Ingredients",
+    "image": "https://drive.google.com/thumbnail?id=18RpSp35zaV2yAa1CXikRD0o2D8GfRT1q&sz=w400"
+  },
+  {
+    "name": "Amul Butter Unsalted",
+    "category": "Spices & Masalas",
+    "sector": "Bakery",
+    "subSector": "Dairy & Cheese",
+    "image": "https://drive.google.com/thumbnail?id=1s_cliJQ21LuV4wlpK2Ktqhyay0dd9sEf&sz=w400"
+  },
+  {
+    "name": "Badi",
+    "category": "Snacks & Papad",
+    "sector": "Restaurant",
+    "subSector": "Ready-to-Cook",
+    "image": "https://drive.google.com/thumbnail?id=18nibNTOT-oOrNGSJ38FepaewwGp8o-Mt&sz=w400"
+  },
+  {
+    "name": "Wheat Whole",
+    "category": "Rice & Flour",
+    "sector": "Bakery",
+    "subSector": "Flour & Grains",
+    "image": "https://drive.google.com/thumbnail?id=1t-MCwCJTT58j0MIslICBcBHNkeU98naX&sz=w400"
+  },
+  {
+    "name": "Sunflower SEEDS",
+    "category": "Oils & Ghee",
+    "sector": "Bakery",
+    "subSector": "Seeds",
+    "image": "https://drive.google.com/thumbnail?id=1mAbDak5OMmjPEI0R84C-9BFb7fa6C2Pl&sz=w400"
+  },
+  {
+    "name": "Moth",
+    "category": "Pulses & Dals",
+    "sector": "Restaurant",
+    "subSector": "Pulses",
+    "image": "https://drive.google.com/thumbnail?id=171aJ_vHsxEcvdUKCUeMGJul6Yah7LNX-&sz=w400"
+  },
+  {
+    "name": "Kaju 2pcs",
+    "category": "Dry Fruits & Nuts",
+    "sector": "Bakery",
+    "subSector": "Nuts",
+    "image": "https://drive.google.com/thumbnail?id=1ikWVbzyJLMF21blph5filYoGFdlkPJJC&sz=w400"
+  },
+  {
+    "name": "Fryola Oil Tin",
+    "category": "Oils & Ghee",
+    "sector": "Restaurant",
+    "subSector": "Cooking Oils",
+    "image": "https://drive.google.com/thumbnail?id=1g-3ELBqGvh4DMYkGvgPZntlmtn4hyysl&sz=w400"
+  },
+  {
+    "name": "Kings Oil Tin",
+    "category": "Oils & Ghee",
+    "sector": "Restaurant",
+    "subSector": "Cooking Oils",
+    "image": "https://drive.google.com/thumbnail?id=1kY5HfPX0pX5CObZogtzDz5zs-ZK1UwYc&sz=w400"
+  },
+  {
+    "name": "SRILALITHA HMT",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Staple Grains",
+    "image": "https://drive.google.com/thumbnail?id=1ynTjOyLiUZshjcq1Ur4q1wri7yrTCmCE&sz=w400"
+  },
+  {
+    "name": "Mustard Sauce 200g",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Sauces",
+    "image": "https://drive.google.com/thumbnail?id=17O8Vvhkui0zhuoXh297RC5e72JziaXGL&sz=w400"
+  },
+  {
+    "name": "Sauce GC 200G",
+    "category": "Sauces & Pickles",
+    "sector": "Restaurant",
+    "subSector": "Sauces",
+    "image": "https://drive.google.com/thumbnail?id=1Xud7D04IciggOw6R-H3zTVVw8Ue0XfG3&sz=w400"
+  },
+  {
+    "name": "Catch PAV Bachi Masala",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1STb9w5elHxgcCaHIOiKNyqPQv0tu3wL4&sz=w400"
+  },
+  {
+    "name": "Catch Dry Ginger Powder",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1oE5fkJ4gUQB1NKTS0tpaUT1h7VpzYI7k&sz=w400"
+  },
+  {
+    "name": "Rajma Masala",
+    "category": "Pulses & Dals",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1DGpAz9YZV4vEvfUP8rmhYg-Wc36nWQj8&sz=w400"
+  },
+  {
+    "name": "Sri Dhaniya Powder",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1P8mhdfP1eHTq29IUpAbN9ziHSyyxjuAA&sz=w400"
+  },
+  {
+    "name": "Jeera Powder",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1cHs6gyIPhlULjSLGubh5LPBsgQ_XlI6o&sz=w400"
+  },
+  {
+    "name": "Cow Ghee",
+    "category": "Oils & Ghee",
+    "sector": "Restaurant",
+    "subSector": "Dairy & Fats",
+    "image": "https://drive.google.com/thumbnail?id=1kHQVWFlemuHxtHyCgmpGT1K3iPEJ2avK&sz=w400"
+  },
+  {
+    "name": "Amul Pure Ghee",
+    "category": "Oils & Ghee",
+    "sector": "Restaurant",
+    "subSector": "Dairy & Fats",
+    "image": "https://drive.google.com/thumbnail?id=1nqksYez736hz0mnkLjG6dQpmj7AtEdd9&sz=w400"
+  },
+  {
+    "name": "Red Chilli Papad",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Accompaniments",
+    "image": "https://drive.google.com/thumbnail?id=1kAt3EzmvGuTb5TPB-Qjr0FSrFksm1eId&sz=w400"
+  },
+  {
+    "name": "Garlic Papad",
+    "category": "Snacks & Papad",
+    "sector": "Restaurant",
+    "subSector": "Accompaniments",
+    "image": "https://drive.google.com/thumbnail?id=1KwB2m7VVV81AMx92nRoZZdDalpJE_sVo&sz=w400"
+  },
+  {
+    "name": "Babaji Ka Masala",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1LzStGjokYTjddoY_oKtsW4tZetpHe0Yb&sz=w400"
+  },
+  {
+    "name": "Milky Mist cond",
+    "category": "Dairy",
+    "sector": "Cafe",
+    "subSector": "Dairy & Sweeteners",
+    "image": "https://drive.google.com/thumbnail?id=1c9jbw9Jo8gfK-D9xtAPvzB066rDJyZYp&sz=w400"
+  },
+  {
+    "name": "Bisleri",
+    "category": "Beverages & Syrups",
+    "sector": "Restaurant",
+    "subSector": "Beverages",
+    "image": "https://drive.google.com/thumbnail?id=1hBUsOhS2MAMZCf5FUTArY1IIqxeBOy5J&sz=w400"
+  },
+  {
+    "name": "Tomato Sauce Smith",
+    "category": "Sauces & Pickles",
+    "sector": "Restaurant",
+    "subSector": "Sauces",
+    "image": "https://drive.google.com/thumbnail?id=1fTBj_rDDLQ1xWSMtel6hOyWhZ4_TsFJR&sz=w400"
+  },
+  {
+    "name": "Rajbhoj Makhana",
+    "category": "Dry Fruits & Nuts",
+    "sector": "Restaurant",
+    "subSector": "Snacks & Dry Goods",
+    "image": "https://drive.google.com/thumbnail?id=1LAujEHRlMaqCWlNQu2aCuShJvA4wOhge&sz=w400"
+  },
+  {
+    "name": "Murmura",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Snacks & Grains",
+    "image": "https://drive.google.com/thumbnail?id=1crgTvN5B_JNw1E2UMfxhOQLdScvYtBRg&sz=w400"
+  },
+  {
+    "name": "Blue Curacao",
+    "category": "Beverages & Syrups",
+    "sector": "Cafe",
+    "subSector": "Beverage Syrups",
+    "image": "https://drive.google.com/thumbnail?id=1_RgaZlvZMGCPNyLMOObgoBl2IhHBPCFS&sz=w400"
+  },
+  {
+    "name": "Red Curry Paste",
+    "category": "Sauces & Pickles",
+    "sector": "Restaurant",
+    "subSector": "Asian Ingredients",
+    "image": "https://drive.google.com/thumbnail?id=1yY_wo6tWTAEH3XzUZTWTskcJX0575QDE&sz=w400"
+  },
+  {
+    "name": "Pineapple Slice",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Fruits & Preserves",
+    "image": "https://drive.google.com/thumbnail?id=1cMAjp8URnhUwpirT0CTwepfc6UCsAJm0&sz=w400"
+  },
+  {
+    "name": "Sauce Powder",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Thickeners & Mixes",
+    "image": "https://drive.google.com/thumbnail?id=1iLxzRJ8UoOAvcyUIFXwq6NfKYcTaBbjp&sz=w400"
+  },
+  {
+    "name": "Sushi Rice",
+    "category": "Rice & Flour",
+    "sector": "Restaurant",
+    "subSector": "Asian Ingredients",
+    "image": "https://drive.google.com/thumbnail?id=1RSulTiQTmz4Lc9r2QdHcpJs2ALj62yzE&sz=w400"
+  },
+  {
+    "name": "Malas Mixed Fruit Jam",
+    "category": "Sauces & Pickles",
+    "sector": "Cafe",
+    "subSector": "Spreads & Preserves",
+    "image": "https://drive.google.com/thumbnail?id=18vQc_qaQFwJY7jUV3xT-IzX06M2tdIyj&sz=w400"
+  },
+  {
+    "name": "Sarwar Paprika Powder",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1dWIpNdPhGJpw1LrOefAUABOaciS7UXrh&sz=w400"
+  },
+  {
+    "name": "Chocos",
+    "category": "Baking",
+    "sector": "Hotel",
+    "subSector": "Breakfast Cereals",
+    "image": "https://drive.google.com/thumbnail?id=1czgEtonQRze2awmvT9CeaJeXGGewe5Fc&sz=w400"
+  },
+  {
+    "name": "Amul Fresh",
+    "category": "Dairy",
+    "sector": "Restaurant",
+    "subSector": "Dairy & Cream",
+    "image": "https://drive.google.com/thumbnail?id=1GsPoRIdUJ16_xdEdQc__sFmHk7Zk7bVF&sz=w400"
+  },
+  {
+    "name": "White Cholocate",
+    "category": "Others",
+    "sector": "Bakery",
+    "subSector": "Confectionery & Baking",
+    "image": "https://drive.google.com/thumbnail?id=1f_ypUbDkk-hQ-Zqy7M3p76taUVUnGgv7&sz=w400"
+  },
+  {
+    "name": "Fortune Sona Rice",
+    "category": "Rice & Flour",
+    "sector": "Restaurant",
+    "subSector": "Staple Grains",
+    "image": "https://drive.google.com/thumbnail?id=1OvyKi9qJMao6Xhz9cS3B-xD1s-5UAXL0&sz=w400"
+  },
+  {
+    "name": "AAdhar oil",
+    "category": "Oils & Ghee",
+    "sector": "Restaurant",
+    "subSector": "Cooking Oils",
+    "image": "https://drive.google.com/thumbnail?id=1r_ICCqEU231bVpvT5cQxYv5ggZ6NnfPs&sz=w400"
+  },
+  {
+    "name": "Salad Mayonnaise",
+    "category": "Dairy",
+    "sector": "Restaurant",
+    "subSector": "Sauces",
+    "image": "https://drive.google.com/thumbnail?id=1oTMnQMHk1co3SeqII7gjXwVsfNuHjyxg&sz=w400"
+  },
+  {
+    "name": "Corn Flour 25Kg",
+    "category": "Rice & Flour",
+    "sector": "Restaurant",
+    "subSector": "Thickeners & Flour",
+    "image": "https://drive.google.com/thumbnail?id=1t-SIIUYrteVmwLyz80wFff4mLyeWGXRn&sz=w400"
+  },
+  {
+    "name": "Milky Mist Paneer",
+    "category": "Dairy",
+    "sector": "Restaurant",
+    "subSector": "Dairy & Cheese",
+    "image": "https://drive.google.com/thumbnail?id=1MiEItN-thNeGLMMtSYKF42C-L8wySIa1&sz=w400"
+  },
+  {
+    "name": "Veg Noodles",
+    "category": "Pasta & Noodles",
+    "sector": "Restaurant",
+    "subSector": "Noodles & Pasta",
+    "image": "https://drive.google.com/thumbnail?id=1r5Yb21tzh8D3rqvosnblhvDZXWSIl-tU&sz=w400"
+  },
+  {
+    "name": "Classic Mango Pickle",
+    "category": "Sauces & Pickles",
+    "sector": "Restaurant",
+    "subSector": "Accompaniments",
+    "image": "https://drive.google.com/thumbnail?id=1-_RRF7_DlzRdMP3fzjRTY-9NhNFQSA-t&sz=w400"
+  },
+  {
+    "name": "Red Cerryies Syrup",
+    "category": "Beverages & Syrups",
+    "sector": "Cafe",
+    "subSector": "Beverage Syrups",
+    "image": "https://drive.google.com/thumbnail?id=1H4DCOW3FVydA7JtLqxTkjR4LJjNuya0Y&sz=w400"
+  },
+  {
+    "name": "Creamy Coconut",
+    "category": "Dairy",
+    "sector": "Restaurant",
+    "subSector": "Dairy Alternatives & Ingredients",
+    "image": "https://drive.google.com/thumbnail?id=1JDIdciSpDBdn_pOYzPg3SjOVDLwRmqrF&sz=w400"
+  },
+  {
+    "name": "Amul Taja",
+    "category": "Dairy",
+    "sector": "Cafe",
+    "subSector": "Dairy & Milk",
+    "image": "https://drive.google.com/thumbnail?id=1E_cvBICLPEA5BZKaj5i1EnNkXO816Kjc&sz=w400"
+  },
+  {
+    "name": "GC Dark Soya Sauce",
+    "category": "Sauces & Pickles",
+    "sector": "Restaurant",
+    "subSector": "Asian Ingredients",
+    "image": "https://drive.google.com/thumbnail?id=1LzBqmYuSAhP39QTLu5XGqAxxqehJfRkp&sz=w400"
+  },
+  {
+    "name": "Guruji Mithaas",
+    "category": "Others",
+    "sector": "Cafe",
+    "subSector": "Syrups & Sweeteners",
+    "image": "https://drive.google.com/thumbnail?id=17LgeUpIT344R1ByY4U1AXJe2EQn6s3k2&sz=w400"
+  },
+  {
+    "name": "Jaggery Powder",
+    "category": "Spices & Masalas",
+    "sector": "Cafe",
+    "subSector": "Sweeteners",
+    "image": "https://drive.google.com/thumbnail?id=1ryfBS68-SpYsxGD9qIgT6qLcr5dlAuuk&sz=w400"
+  },
+  {
+    "name": "Popcorn Kernels",
+    "category": "Snacks & Papad",
+    "sector": "Canteen",
+    "subSector": "Snacks & Ingredients",
+    "image": "https://drive.google.com/thumbnail?id=1QLwEvxhPX9rZ7pE7416OAZnPV-PUdPxJ&sz=w400"
+  },
+  {
+    "name": "777 sarbat",
+    "category": "Beverages & Syrups",
+    "sector": "Cafe",
+    "subSector": "Beverage Syrups",
+    "image": "https://drive.google.com/thumbnail?id=1u6v8VEaWQo2R6tRz8fCr_bj-9ia-817t&sz=w400"
+  },
+  {
+    "name": "Desi Ghee",
+    "category": "Oils & Ghee",
+    "sector": "Restaurant",
+    "subSector": "Dairy & Fats",
+    "image": "https://drive.google.com/thumbnail?id=1gc5GFnwlJoyeiazTDc2GYOSl1afcn4hH&sz=w400"
+  },
+  {
+    "name": "Sarbat Khus",
+    "category": "Beverages & Syrups",
+    "sector": "Cafe",
+    "subSector": "Beverage Syrups",
+    "image": "https://drive.google.com/thumbnail?id=1uLLTKK41T6xzJ3Twob4CRySLLtul3KJH&sz=w400"
+  },
+  {
+    "name": "Sarbat Rose",
+    "category": "Beverages & Syrups",
+    "sector": "Cafe",
+    "subSector": "Beverage Syrups",
+    "image": "https://drive.google.com/thumbnail?id=16vGIlSLRWFeQVlrWDKdD4VI53iOK8UyA&sz=w400"
+  },
+  {
+    "name": "R Pure Sanath Powder",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "General",
+    "image": "https://drive.google.com/thumbnail?id=1Y5VqtBPbuvynsVlqkY3_snzjuBRSZ-Xk&sz=w400"
+  },
+  {
+    "name": "Semiya",
+    "category": "Pasta & Noodles",
+    "sector": "Restaurant",
+    "subSector": "Noodles & Grains",
+    "image": "https://drive.google.com/thumbnail?id=1R2Vn15z9hv8nTmh7DkuNeGAoxbXB7T92&sz=w400"
+  },
+  {
+    "name": "Choco Chips",
+    "category": "Baking",
+    "sector": "Bakery",
+    "subSector": "Baking Ingredients",
+    "image": "https://drive.google.com/thumbnail?id=1zRUYwmWD5eNvR44hcQ_LZnLpkWsrvxZR&sz=w400"
+  },
+  {
+    "name": "Dry Fruits",
+    "category": "Dry Fruits & Nuts",
+    "sector": "Hotel",
+    "subSector": "Nuts & Dried Fruits",
+    "image": "https://drive.google.com/thumbnail?id=1rwsG-wapOdB7gzjQf4uqxT7O7y_Avd7f&sz=w400"
+  },
+  {
+    "name": "Phalli Spl",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "General",
+    "image": "https://drive.google.com/thumbnail?id=1M3MmIUSXnBc6qI-ab3FgkyE9UgdNQecK&sz=w400"
+  },
+  {
+    "name": "Amul Cheese",
+    "category": "Dairy",
+    "sector": "Restaurant",
+    "subSector": "Dairy Products",
+    "image": "https://drive.google.com/thumbnail?id=1Acj1hg4LFH23bWCHr9Ckyo99qqrYyjO8&sz=w400"
+  },
+  {
+    "name": "Switz Spring Roll",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Snacks & Appetizers",
+    "image": "https://drive.google.com/thumbnail?id=1IAVBhAcHpxU5aCdrHcxtob-xzSx7eiR_&sz=w400"
+  },
+  {
+    "name": "Green Peas",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Vegetables",
+    "image": "https://drive.google.com/thumbnail?id=1b0HVTN7vEHFjIfAlJ6m2uVUmw4L-TH56&sz=w400"
+  },
+  {
+    "name": "Premium Butter",
+    "category": "Oils & Ghee",
+    "sector": "Restaurant",
+    "subSector": "Dairy Products",
+    "image": "https://drive.google.com/thumbnail?id=1juutk-xKv-6r4haMQQAc3T5vOp99lOYo&sz=w400"
+  },
+  {
+    "name": "Nutralite White Butter",
+    "category": "Oils & Ghee",
+    "sector": "Restaurant",
+    "subSector": "Spreads",
+    "image": "https://drive.google.com/thumbnail?id=1ObheSOU6Osjq5txlA_SeRNzwujgn4_CD&sz=w400"
+  },
+  {
+    "name": "Pani Puri Masala",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices & Seasonings",
+    "image": "https://drive.google.com/thumbnail?id=1itfod8i7S55L9z2BQ8wuUtL97iqqElXv&sz=w400"
+  },
+  {
+    "name": "MDH Meat Ka Masala",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices & Seasonings",
+    "image": "https://drive.google.com/thumbnail?id=1jlKlmsChkkRNF0BC9J2CXUhgQ6YLEfT2&sz=w400"
+  },
+  {
+    "name": "Iodised Crystal Salt",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Staples",
+    "image": "https://drive.google.com/thumbnail?id=1vnHVpqI_16iZYI5dpdK9DFjstkBlE5MX&sz=w400"
+  },
+  {
+    "name": "Try Mi Papad Plain",
+    "category": "Snacks & Papad",
+    "sector": "Restaurant",
+    "subSector": "Snacks & Accompaniments",
+    "image": "https://drive.google.com/thumbnail?id=11TlaLroTi8NkTrdIVh5m3KQKcxDGOSz4&sz=w400"
+  },
+  {
+    "name": "Big Boss Millet",
+    "category": "Rice & Flour",
+    "sector": "Restaurant",
+    "subSector": "Grains & Staples",
+    "image": "https://drive.google.com/thumbnail?id=1xbg1r-DuneRicYM0Zj-GZ3E_GyzxoiZK&sz=w400"
+  },
+  {
+    "name": "Ragi Flour",
+    "category": "Rice & Flour",
+    "sector": "Restaurant",
+    "subSector": "Flour",
+    "image": "https://drive.google.com/thumbnail?id=13d5d7YLQuhRSpoTfu56hvN0RFphP4d70&sz=w400"
+  },
+  {
+    "name": "Pre Diamond Makhana",
+    "category": "Dry Fruits & Nuts",
+    "sector": "Cafe",
+    "subSector": "Snacks",
+    "image": "https://drive.google.com/thumbnail?id=1HniFgdrGn2OgF72YtMsUEzpYCHaNDDTX&sz=w400"
+  },
+  {
+    "name": "Catch Kasmiri Mirch Powder",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices & Seasonings",
+    "image": "https://drive.google.com/thumbnail?id=1NwyhSIcKxpH2FIUTmGIJDAV708mvtX2O&sz=w400"
+  },
+  {
+    "name": "Dry Rose Patta",
+    "category": "Rice & Flour",
+    "sector": "Restaurant",
+    "subSector": "Garnishes & Flavorings",
+    "image": "https://drive.google.com/thumbnail?id=1gjBHr-oNNWL2iWVWJ-5_qMC6V02fRZ27&sz=w400"
+  },
+  {
+    "name": "Souf",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices & Seasonings",
+    "image": "https://drive.google.com/thumbnail?id=1aX1MgZCSgL3QVYJlVdTlf_1ulSXlYhKK&sz=w400"
+  },
+  {
+    "name": "Red Chilli Flakes",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices & Seasonings",
+    "image": "https://drive.google.com/thumbnail?id=1bR-prRiyk-qeaoQoSSNeHnBtBktyr3Zp&sz=w400"
+  },
+  {
+    "name": "Del Mont Tomato K 8G",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Condiments",
+    "image": "https://drive.google.com/thumbnail?id=1kX8E4_iw0stOdHbVzp1_ljz_Ovc3IRnE&sz=w400"
+  },
+  {
+    "name": "Anjani Sweet Souf",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Mouth Fresheners",
+    "image": "https://drive.google.com/thumbnail?id=1GLcgx4LwXJFA3ibS7_vdZfmEBFyPO3H5&sz=w400"
+  },
+  {
+    "name": "Ganesh Papad",
+    "category": "Snacks & Papad",
+    "sector": "Restaurant",
+    "subSector": "Snacks & Accompaniments",
+    "image": "https://drive.google.com/thumbnail?id=1hJ-JY1sPJBH2V2h-GDVn_9_74rHSLjms&sz=w400"
+  },
+  {
+    "name": "PERI PERI Marinade",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Marinades & Sauces",
+    "image": "https://drive.google.com/thumbnail?id=1w1CQMWVwriyqRW8H5MMWpevxHiDCHDTS&sz=w400"
+  },
+  {
+    "name": "Bush RPS",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "General",
+    "image": "https://drive.google.com/thumbnail?id=1eXATH0vVIvb5uJ6eSnJbNy70ynQ7GqCS&sz=w400"
+  },
+  {
+    "name": "ReFined Sugar",
+    "category": "Sugar & Salt",
+    "sector": "Cafe",
+    "subSector": "Sweeteners",
+    "image": "https://drive.google.com/thumbnail?id=162056ZPgRRiN_h_X7B2fxUd0yoRhLf50&sz=w400"
+  },
+  {
+    "name": "Black Pepper Powder",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices & Seasonings",
+    "image": "https://drive.google.com/thumbnail?id=1IDdQR00f98Fyy-D2bzkvCbE90B6J7bfp&sz=w400"
+  },
+  {
+    "name": "Tata Salt Crystal",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Staples",
+    "image": "https://drive.google.com/thumbnail?id=1p6YyAWbcKxcyl-9caVM9FhXiKC1rEhlh&sz=w400"
+  },
+  {
+    "name": "Annapurna Chki Atta",
+    "category": "Rice & Flour",
+    "sector": "Restaurant",
+    "subSector": "Flour",
+    "image": "https://drive.google.com/thumbnail?id=1zIk0i6bHiB_jALCMBg-bLB1Fa9WSBWts&sz=w400"
+  },
+  {
+    "name": "Ankur Salt",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Staples",
+    "image": "https://drive.google.com/thumbnail?id=1CFd85zGSQewX3esZtDgTRaFKGfFc3WL4&sz=w400"
+  },
+  {
+    "name": "Kasuri Mehthe",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices & Seasonings",
+    "image": "https://drive.google.com/thumbnail?id=1llv1TjQCswEOSr1IBCUX7TcBzOHKDEWL&sz=w400"
+  },
+  {
+    "name": "Shabash CUT Mango Pickle",
+    "category": "Sauces & Pickles",
+    "sector": "Restaurant",
+    "subSector": "Pickles & Condiments",
+    "image": "https://drive.google.com/thumbnail?id=13w8F0js_T97BuPk2AB7-FJN_bVua3otN&sz=w400"
+  },
+  {
+    "name": "Swastik Mango Pickle",
+    "category": "Sauces & Pickles",
+    "sector": "Restaurant",
+    "subSector": "Pickles & Condiments",
+    "image": "https://drive.google.com/thumbnail?id=1JlyFKW0CUhc45DgtqBhMlriXKyeChoPc&sz=w400"
+  },
+  {
+    "name": "Gongrua Pickle",
+    "category": "Sauces & Pickles",
+    "sector": "Restaurant",
+    "subSector": "Pickles & Condiments",
+    "image": "https://drive.google.com/thumbnail?id=1fZHWXWjzS-KO8tVEvQmk98aBKugw9bBh&sz=w400"
+  },
+  {
+    "name": "Dansal Soya Granules",
+    "category": "Sauces & Pickles",
+    "sector": "Restaurant",
+    "subSector": "Proteins & Alternatives",
+    "image": "https://drive.google.com/thumbnail?id=10Q-GLEv0f_K-NfhYyuZGlMLizhRfFvyz&sz=w400"
+  },
+  {
+    "name": "Curd Chilli",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Accompaniments",
+    "image": "https://drive.google.com/thumbnail?id=1jQmGOgnD0jGbbYZDHoKniuV2fpi2KOkO&sz=w400"
+  },
+  {
+    "name": "watermelon seeds.",
+    "category": "Seeds",
+    "sector": "Restaurant",
+    "subSector": "Nuts & Seeds",
+    "image": "https://drive.google.com/thumbnail?id=1fkynro4k2CYw6T9nDegtRxj-fO9zYBRu&sz=w400"
+  },
+  {
+    "name": "K Phool",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Spices & Seasonings",
+    "image": "https://drive.google.com/thumbnail?id=1DuIfwuzZPg_PIKx_pHumjcEaVSkag9yd&sz=w400"
+  },
+  {
+    "name": "Red Label Tea",
+    "category": "Tea & Coffee",
+    "sector": "Cafe",
+    "subSector": "Beverages",
+    "image": "https://drive.google.com/thumbnail?id=1mzkG5IoHzZ3J5TUR-ymBJ6jEI7fuWeN6&sz=w400"
+  },
+  {
+    "name": "Cookery Little Millet",
+    "category": "Rice & Flour",
+    "sector": "Restaurant",
+    "subSector": "Grains & Staples",
+    "image": "https://drive.google.com/thumbnail?id=1t64nZCGH_YK7WOws-yjsVleCHs6FVnbV&sz=w400"
+  },
+  {
+    "name": "Sagar Falooda Sev",
+    "category": "Snacks & Papad",
+    "sector": "Cafe",
+    "subSector": "Dessert Ingredients",
+    "image": "https://drive.google.com/thumbnail?id=1oP6HL56kpnYLPnF5LEpw7Smd-VFuhn-p&sz=w400"
+  },
+  {
+    "name": "MDH Chana Masal",
+    "category": "Pulses & Dals",
+    "sector": "Restaurant",
+    "subSector": "Spices & Seasonings",
+    "image": "https://drive.google.com/thumbnail?id=1cqJwfa4BV7LX2WdTGeoDorU6imE11ywy&sz=w400"
+  },
+  {
+    "name": "Maraconi Pasta",
+    "category": "Pasta & Noodles",
+    "sector": "Restaurant",
+    "subSector": "Pasta & Noodles",
+    "image": "https://drive.google.com/thumbnail?id=1z1h9PTzinMkK3xit1lqlUzBsbKEi0j-u&sz=w400"
+  },
+  {
+    "name": "Ginzer Garlic Paste",
+    "category": "Sauces & Pickles",
+    "sector": "Restaurant",
+    "subSector": "Pastes & Purees",
+    "image": "https://drive.google.com/thumbnail?id=1TufnCTUmCYayzkbWfcVlCDzvYXDDMYxX&sz=w400"
+  },
+  {
+    "name": "Baking Powder",
+    "category": "Spices & Masalas",
+    "sector": "Bakery",
+    "subSector": "Baking Ingredients",
+    "image": "https://drive.google.com/thumbnail?id=1XjkNrcWdd8l_sn1stN6VUxqJBiuKHpwi&sz=w400"
+  },
+  {
+    "name": "Vanilla Flavour",
+    "category": "Baking",
+    "sector": "Bakery",
+    "subSector": "Flavorings & Essences",
+    "image": "https://drive.google.com/thumbnail?id=13zIVOzqq1V21pqGmBjFtByJicIuzDg7l&sz=w400"
+  },
+  {
+    "name": "72 M Alumi Foil",
+    "category": "Oils & Ghee",
+    "sector": "Restaurant",
+    "subSector": "Kitchen Supplies",
+    "image": "https://drive.google.com/thumbnail?id=1KQd1rtfnCfKLN-ugrC2AY2DVEQRzDVOU&sz=w400"
+  },
+  {
+    "name": "SpacHetti Pasta gc",
+    "category": "Pasta & Noodles",
+    "sector": "Restaurant",
+    "subSector": "Pasta & Noodles",
+    "image": "https://drive.google.com/thumbnail?id=1xCzIeyD8eGPI5J_HnbCpxgjbyADaWuV3&sz=w400"
+  },
+  {
+    "name": "MDH Jeera Masala",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices & Seasonings",
+    "image": "https://drive.google.com/thumbnail?id=1bgdnpa3cM0CtS4uM-CQKQrz3DA6OxtCC&sz=w400"
+  },
+  {
+    "name": "Anchur Powder",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices & Seasonings",
+    "image": "https://drive.google.com/thumbnail?id=1ZwkuvUl1VjBU-5v3XxR28iNjh6Lcd9Ia&sz=w400"
+  },
+  {
+    "name": "MDH Kitchen King",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Spices & Seasonings",
+    "image": "https://drive.google.com/thumbnail?id=119r9pVV_o6ILFSBfxRuJ2XW9VbK6mqEK&sz=w400"
+  },
+  {
+    "name": "MDH Kasmiri Mirchi",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Spices & Seasonings",
+    "image": "https://drive.google.com/thumbnail?id=1zZGEJFTvpFEPj4D8w9ERg3uoeOe72a7s&sz=w400"
+  },
+  {
+    "name": "Everst Sambhar Masala",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices & Seasonings",
+    "image": "https://drive.google.com/thumbnail?id=1_fDlGppl9ApJed7o9KjyYEQWNpi1tqBM&sz=w400"
+  },
+  {
+    "name": "R Pure Anardana Powder",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1vH-0SdxFc7F_IY0IoM0sTBvBfeqKzuYt&sz=w400"
+  },
+  {
+    "name": "MDH Chat Masala",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1fSLKloU6j849IALv5CFq3PPguG_7TDqQ&sz=w400"
+  },
+  {
+    "name": "MDH bIRYANI MASALA",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1lEXC_cgDprMYQJKyfW1dmRVKvFjo-ooF&sz=w400"
+  },
+  {
+    "name": "Ace Tomato Puree",
+    "category": "Sauces & Pickles",
+    "sector": "Restaurant",
+    "subSector": "Canned Vegetables",
+    "image": "https://drive.google.com/thumbnail?id=1GsSPX0_82SBGbFx-7AB-TCHChyGINMsb&sz=w400"
+  },
+  {
+    "name": "Pineapple Slices",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Canned Fruit",
+    "image": "https://drive.google.com/thumbnail?id=1PxJ6kSXqEGaBnjkFSRYYYrFI_bHt1qvu&sz=w400"
+  },
+  {
+    "name": "Tata Soulfull cornflakes",
+    "category": "Cereals",
+    "sector": "Hotel",
+    "subSector": "Breakfast Cereals",
+    "image": "https://drive.google.com/thumbnail?id=1LbMPncxIF2vhaV6sz8kHynNGto1cX4nq&sz=w400"
+  },
+  {
+    "name": "Tata Soulfull Millets",
+    "category": "Rice & Flour",
+    "sector": "Hotel",
+    "subSector": "Grains",
+    "image": "https://drive.google.com/thumbnail?id=1w_zIJ59TM12nvs7dw_CAkU1F3hgUR7-l&sz=w400"
+  },
+  {
+    "name": "Tahena",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Condiments",
+    "image": "https://drive.google.com/thumbnail?id=1rvvIE-gaSe3rJvmzNwJzK2-Ht3N_CXcP&sz=w400"
+  },
+  {
+    "name": "Mango Manna",
+    "category": "Beverages & Syrups",
+    "sector": "Cafe",
+    "subSector": "Fruit Puree",
+    "image": "https://drive.google.com/thumbnail?id=1PfisX8FTOCFJY3Ep_NmbkgKqyzeiXyGP&sz=w400"
+  },
+  {
+    "name": "Patanchali M oil",
+    "category": "Oils & Ghee",
+    "sector": "Restaurant",
+    "subSector": "Cooking Oil",
+    "image": "https://drive.google.com/thumbnail?id=1UEDxHyUX5AP-2crAUzdy1g0PC1Exsc4b&sz=w400"
+  },
+  {
+    "name": "Strawberry crush",
+    "category": "Beverages & Syrups",
+    "sector": "Cafe",
+    "subSector": "Beverage Concentrates",
+    "image": "https://drive.google.com/thumbnail?id=1exw5MIOp2ksqmFYMEjSLN4eDV9sv0N3s&sz=w400"
+  },
+  {
+    "name": "Chocolate Sauce",
+    "category": "Sauces & Pickles",
+    "sector": "Cafe",
+    "subSector": "Dessert Toppings",
+    "image": "https://drive.google.com/thumbnail?id=14kCGY5Sc4tQGGtjIzn_Dmv-nsDyoL7Ea&sz=w400"
+  },
+  {
+    "name": "Malas Pineapple",
+    "category": "Others",
+    "sector": "Cafe",
+    "subSector": "Beverage Concentrates",
+    "image": "https://drive.google.com/thumbnail?id=1u-4aMxRVhKkvaucVHy7LoCDHoi8Ak4uD&sz=w400"
+  },
+  {
+    "name": "Malas KIwi",
+    "category": "Others",
+    "sector": "Cafe",
+    "subSector": "Beverage Concentrates",
+    "image": "https://drive.google.com/thumbnail?id=1GVq5eel_nGRUuctqkMmTBHCn8nmsVfDS&sz=w400"
+  },
+  {
+    "name": "Malas Strrawberry",
+    "category": "Others",
+    "sector": "Cafe",
+    "subSector": "Beverage Concentrates",
+    "image": "https://drive.google.com/thumbnail?id=19cqb3b1ba6Uo4N_mZCiQdcvJG9X1eIUy&sz=w400"
+  },
+  {
+    "name": "Malas BlueBerry",
+    "category": "Others",
+    "sector": "Cafe",
+    "subSector": "Beverage Concentrates",
+    "image": "https://drive.google.com/thumbnail?id=1lt8pJ8aYhOPq6_328fkVkgnbS60CS_7C&sz=w400"
+  },
+  {
+    "name": "MTR Sambhar Powder",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1Q7BKEgLB3BR3yGn-RD5eVzTemw_Bynyb&sz=w400"
+  },
+  {
+    "name": "Fryola Sunflower oil",
+    "category": "Oils & Ghee",
+    "sector": "Restaurant",
+    "subSector": "Cooking Oil",
+    "image": "https://drive.google.com/thumbnail?id=18w1__Ogtr5gVRZAUGmJ9ZwIWKKv8E3de&sz=w400"
+  },
+  {
+    "name": "Eggless Mayonnase",
+    "category": "Dairy",
+    "sector": "Restaurant",
+    "subSector": "Condiments",
+    "image": "https://drive.google.com/thumbnail?id=1EU2M2C-zOQwDqBQrRfNcn6Odwm3Yx3Pa&sz=w400"
+  },
+  {
+    "name": "Madras SHambhar Powder",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=14T_il8rOm2G5_2TT-LTeyuVHuYcJJuAi&sz=w400"
+  },
+  {
+    "name": "Freedom Oil",
+    "category": "Oils & Ghee",
+    "sector": "Restaurant",
+    "subSector": "Cooking Oil",
+    "image": "https://drive.google.com/thumbnail?id=1vzMAAFExd5RSN_w22IqaSQdQojmyZKSX&sz=w400"
+  },
+  {
+    "name": "Bush Food Colour",
+    "category": "Others",
+    "sector": "Bakery",
+    "subSector": "Baking Ingredients",
+    "image": "https://drive.google.com/thumbnail?id=1cF8UQdkJwsmezDt4rPql-lmIppTHGZiU&sz=w400"
+  },
+  {
+    "name": "Badshah Gram Masala 2",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1JNZ40Apw2_mhLFCR2TFOBo5gTf-jbSF7&sz=w400"
+  },
+  {
+    "name": "Swastik Chat Masala",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1QmBEE8b1oIDLpCy6CvfCxfhm6p4O6Hdl&sz=w400"
+  },
+  {
+    "name": "Tata Salt",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Seasonings",
+    "image": "https://drive.google.com/thumbnail?id=1BeSep2I-0GX2nsul0eTSzj-GW_r9njiD&sz=w400"
+  },
+  {
+    "name": "Pink Salt",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Seasonings",
+    "image": "https://drive.google.com/thumbnail?id=1zDd2RGDsRrc6DmhpzUVPtFmL7zNKSYMP&sz=w400"
+  },
+  {
+    "name": "Tetley Tea Flavour",
+    "category": "Tea & Coffee",
+    "sector": "Cafe",
+    "subSector": "Beverages",
+    "image": "https://drive.google.com/thumbnail?id=1t_YZQOU5eOmHkFFvIsA-57bXIiQ8YNUQ&sz=w400"
+  },
+  {
+    "name": "Achi Ckicken Masala",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1ecVZwYYDIEYtWz-udYcJ9DEbD6LF1jaa&sz=w400"
+  },
+  {
+    "name": "Paprika Powder",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=18MjUkw8tEpI2iStFkf8vU9gTJDOLUdo8&sz=w400"
+  },
+  {
+    "name": "Coriander powder",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1Ju8eknObgIs9NzOtznA3QtQLG8f0uod7&sz=w400"
+  },
+  {
+    "name": "SwaSTIK Chilli Powder",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1C3jxOl8xQI9-hBDih24mubb14gGobPrX&sz=w400"
+  },
+  {
+    "name": "Achhi Chilli Powder",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1ZsPfCanv7LsKKOffsj7vo-e6wcjWK3SB&sz=w400"
+  },
+  {
+    "name": "Panko",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Coating",
+    "image": "https://drive.google.com/thumbnail?id=1CtZ2N3p_hT-hn7ifBRLpalUIhAjo2uUn&sz=w400"
+  },
+  {
+    "name": "Maggi Masala",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Seasonings",
+    "image": "https://drive.google.com/thumbnail?id=1SG3GlYgKxAm-FaD-AZ6zYIoPJDK7Mwwv&sz=w400"
+  },
+  {
+    "name": "Fryums Pappad",
+    "category": "Snacks & Papad",
+    "sector": "Restaurant",
+    "subSector": "Snacks",
+    "image": "https://drive.google.com/thumbnail?id=11--218MqGojCkXqLtHsuZcyuihr_zG7P&sz=w400"
+  },
+  {
+    "name": "Chowatty Noodles",
+    "category": "Pasta & Noodles",
+    "sector": "Restaurant",
+    "subSector": "Pasta & Noodles",
+    "image": "https://drive.google.com/thumbnail?id=1o8u5ytJQKN_aUFVy3hpRmUGRXUDwhdc4&sz=w400"
+  },
+  {
+    "name": "Tomato Paste Cane",
+    "category": "Sauces & Pickles",
+    "sector": "Restaurant",
+    "subSector": "Canned Vegetables",
+    "image": "https://drive.google.com/thumbnail?id=1aqEEkXhhXE2tJWBRejxaESWUSlGdVDdY&sz=w400"
+  },
+  {
+    "name": "Water Chesnuts",
+    "category": "Dry Fruits & Nuts",
+    "sector": "Restaurant",
+    "subSector": "Canned Vegetables",
+    "image": "https://drive.google.com/thumbnail?id=1U_1LQfLqcCacMqtNhpxOxVOJ7CqyjYWn&sz=w400"
+  },
+  {
+    "name": "Totato Kechp 5Kg",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Condiments",
+    "image": "https://drive.google.com/thumbnail?id=1Z9Umkh9f52F4wWBVSwGlEAnTyCT83o3n&sz=w400"
+  },
+  {
+    "name": "Coca Mix Powder",
+    "category": "Spices & Masalas",
+    "sector": "Bakery",
+    "subSector": "Baking Ingredients",
+    "image": "https://drive.google.com/thumbnail?id=1y4y0bwoXeKw6Cbn6sOp9hFb9ASZznLmp&sz=w400"
+  },
+  {
+    "name": "Icing Sugar",
+    "category": "Baking",
+    "sector": "Bakery",
+    "subSector": "Baking Ingredients",
+    "image": "https://drive.google.com/thumbnail?id=1YEMUkyjaeaWgpiuZBoN7L-2V-e0K-nBM&sz=w400"
+  },
+  {
+    "name": "Eco Valley Oats",
+    "category": "Cereals",
+    "sector": "Hotel",
+    "subSector": "Breakfast Cereals",
+    "image": "https://drive.google.com/thumbnail?id=1QkeMLqXkr7rXDsFGh-v0F8ZLKGsA5Z5G&sz=w400"
+  },
+  {
+    "name": "Oats",
+    "category": "Cereals",
+    "sector": "Hotel",
+    "subSector": "Breakfast Cereals",
+    "image": "https://drive.google.com/thumbnail?id=1Sc61n6U3rYNlAbQe3Xbf9VPu6CDOONaU&sz=w400"
+  },
+  {
+    "name": "Jamun Mix",
+    "category": "Sauces & Pickles",
+    "sector": "Cafe",
+    "subSector": "Beverage Concentrates",
+    "image": "https://drive.google.com/thumbnail?id=1iGDUKCRPO8lejPwqSXXInrwdgjdGBmy7&sz=w400"
+  },
+  {
+    "name": "Tata Saulfull Millet Corn Flake",
+    "category": "Rice & Flour",
+    "sector": "Hotel",
+    "subSector": "Breakfast Cereals",
+    "image": "https://drive.google.com/thumbnail?id=1gLgY2kP5hKE9Qc9lxB03ft6Sh6O0aqmQ&sz=w400"
+  },
+  {
+    "name": "Tata Saulfull Millet",
+    "category": "Rice & Flour",
+    "sector": "Hotel",
+    "subSector": "Grains",
+    "image": "https://drive.google.com/thumbnail?id=1voj8Un3DZfj38y5RqIq90s98csSTcYG0&sz=w400"
+  },
+  {
+    "name": "Elbow Pasta",
+    "category": "Pasta & Noodles",
+    "sector": "Restaurant",
+    "subSector": "Pasta & Noodles",
+    "image": "https://drive.google.com/thumbnail?id=1CuMlw__La8-_803wWBK7Wc-Kxtu0fNbe&sz=w400"
+  },
+  {
+    "name": "Tomato Pickle",
+    "category": "Sauces & Pickles",
+    "sector": "Restaurant",
+    "subSector": "Pickles",
+    "image": "https://drive.google.com/thumbnail?id=1erbI0lmLuIdRPAvEE_ErvU0mD_tJGqJL&sz=w400"
+  },
+  {
+    "name": "Mix Veg Pickle",
+    "category": "Sauces & Pickles",
+    "sector": "Restaurant",
+    "subSector": "Pickles",
+    "image": "https://drive.google.com/thumbnail?id=1asKW_EoMRKe8ZAb1oJqYZiSXd_1zTwK3&sz=w400"
+  },
+  {
+    "name": "Badshah Gram Masala",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1RPhImvj6v69NVW_jNNyi-oo6bgXDBLUG&sz=w400"
+  },
+  {
+    "name": "Sambhar Powder",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices & Mixes",
+    "image": "https://drive.google.com/thumbnail?id=1t_XwsJlZ-DKTbi5l2o-ycgyejImtrjbs&sz=w400"
+  },
+  {
+    "name": "Bourn Vita",
+    "category": "Tea & Coffee",
+    "sector": "Cafe",
+    "subSector": "Beverages",
+    "image": "https://drive.google.com/thumbnail?id=192hZI9pGOaMswz0r0u8bR5zGktY_LTMg&sz=w400"
+  },
+  {
+    "name": "Infant Milk Food",
+    "category": "Dairy",
+    "sector": "Restaurant",
+    "subSector": "General",
+    "image": "https://drive.google.com/thumbnail?id=1cw4pTPVEFT9fSYs0HlhudZBVWjGBW92N&sz=w400"
+  },
+  {
+    "name": "Roasted Vermicelli",
+    "category": "Pasta & Noodles",
+    "sector": "Restaurant",
+    "subSector": "Grains & Pasta",
+    "image": "https://drive.google.com/thumbnail?id=10QXNezzTdyEkU9XfrptrbfaflbM8sF31&sz=w400"
+  },
+  {
+    "name": "MTR Seviyan Vermicelli",
+    "category": "Pasta & Noodles",
+    "sector": "Restaurant",
+    "subSector": "Grains & Pasta",
+    "image": "https://drive.google.com/thumbnail?id=1uKlldJzdn9ud8J0ZyvoZ6X4_812LECyd&sz=w400"
+  },
+  {
+    "name": "Immunity Boosting",
+    "category": "Tea & Coffee",
+    "sector": "Cafe",
+    "subSector": "Beverages",
+    "image": "https://drive.google.com/thumbnail?id=1OSutPMk3G1T-8TarXsWng7p7mJoOAq3q&sz=w400"
+  },
+  {
+    "name": "Fusilli Pasta.",
+    "category": "Pasta & Noodles",
+    "sector": "Restaurant",
+    "subSector": "Pasta & Noodles",
+    "image": "https://drive.google.com/thumbnail?id=1GfjhWmZsLrFoHEjHom0kbEJRtFN7W4jV&sz=w400"
+  },
+  {
+    "name": "Agneshi Pasta",
+    "category": "Pasta & Noodles",
+    "sector": "Restaurant",
+    "subSector": "Pasta & Noodles",
+    "image": "https://drive.google.com/thumbnail?id=1gMTrVs8TGL1kNm7dN6sH3sl3FwuyEbkM&sz=w400"
+  },
+  {
+    "name": "Corn Flakes",
+    "category": "Others",
+    "sector": "Hotel",
+    "subSector": "Cereals",
+    "image": "https://drive.google.com/thumbnail?id=1WzPUrh8l7d3fhLf7kkjZnI00SfQDdO99&sz=w400"
+  },
+  {
+    "name": "Annapurna Appalam",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Snacks & Accompaniments",
+    "image": "https://drive.google.com/thumbnail?id=1vQfHzPt5tXpRnvyVTrPbWL7Ll_0OdH6J&sz=w400"
+  },
+  {
+    "name": "Maruthi Appalam Papad",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Snacks & Accompaniments",
+    "image": "https://drive.google.com/thumbnail?id=113Q_2yPtWoR6lHJjcMCQyFTCBuORRYsS&sz=w400"
+  },
+  {
+    "name": "Jeera Rice Papad",
+    "category": "Rice & Flour",
+    "sector": "Restaurant",
+    "subSector": "Snacks & Accompaniments",
+    "image": "https://drive.google.com/thumbnail?id=1jLFCtg9sNyhu295wJpWXmpC-8FbggVH2&sz=w400"
+  },
+  {
+    "name": "Muskan Makhana",
+    "category": "Dry Fruits & Nuts",
+    "sector": "Cafe",
+    "subSector": "Snacks",
+    "image": "https://drive.google.com/thumbnail?id=1D9c3rr58FbIkhwM5ZpKhJGAdrk5sOqY8&sz=w400"
+  },
+  {
+    "name": "Varam Javitri",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1PZsDrVDvPx9UCIz3bUmeDf1igdTdM5MG&sz=w400"
+  },
+  {
+    "name": "Herbs and Spices",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Spices & Herbs",
+    "image": "https://drive.google.com/thumbnail?id=1AjloAlNAcPrndhQ4Fog-1JM3fudY_1q8&sz=w400"
+  },
+  {
+    "name": "Yellow Chilli Powder",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1WHZG2qXxpX6e9FChHdbDrcba-Pkh_vJj&sz=w400"
+  },
+  {
+    "name": "Tirumala Noodles",
+    "category": "Pasta & Noodles",
+    "sector": "Restaurant",
+    "subSector": "Pasta & Noodles",
+    "image": "https://drive.google.com/thumbnail?id=1reWygdhc9X-WV30yUgboTRyA9IkztYYf&sz=w400"
+  },
+  {
+    "name": "Aashirvaad Atta",
+    "category": "Others",
+    "sector": "Bakery",
+    "subSector": "Flour",
+    "image": "https://drive.google.com/thumbnail?id=1JL9L0yAxqNz-jRO75iPBiW2uKshrQlvZ&sz=w400"
+  },
+  {
+    "name": "Shezwan Chatney",
+    "category": "Sauces & Pickles",
+    "sector": "Restaurant",
+    "subSector": "Sauces & Condiments",
+    "image": "https://drive.google.com/thumbnail?id=18e0WC4ODZgV2NfZX3GwL5t_bYyVZatRM&sz=w400"
+  },
+  {
+    "name": "Premium Dark  Soy Sauce",
+    "category": "Sauces & Pickles",
+    "sector": "Restaurant",
+    "subSector": "General",
+    "image": "https://drive.google.com/thumbnail?id=1DO5vvogg-m8o7aNX-caOJkMwdxZdmLDx&sz=w400"
+  },
+  {
+    "name": "Premium Light Soy Sauce",
+    "category": "Sauces & Pickles",
+    "sector": "Restaurant",
+    "subSector": "Sauces & Condiments",
+    "image": "https://drive.google.com/thumbnail?id=1dmBrZngscOup5fObKV87EYg8pRarVeId&sz=w400"
+  },
+  {
+    "name": "Hot Peri 2 Sauce",
+    "category": "Sauces & Pickles",
+    "sector": "Restaurant",
+    "subSector": "Sauces & Condiments",
+    "image": "https://drive.google.com/thumbnail?id=1ZVaqsjgGPb3xYJGRx0ikALjDOwEkLps2&sz=w400"
+  },
+  {
+    "name": "Barbecue Sauce",
+    "category": "Sauces & Pickles",
+    "sector": "Restaurant",
+    "subSector": "Sauces & Condiments",
+    "image": "https://drive.google.com/thumbnail?id=1JDn_1JU69rme5lkb-Vc8TwiYlBFDZ8ob&sz=w400"
+  },
+  {
+    "name": "Kewra e Khas",
+    "category": "Others",
+    "sector": "Bakery",
+    "subSector": "Flavorings & Essences",
+    "image": "https://drive.google.com/thumbnail?id=18464XpawQLaUjsTIfiSkp4phbJnChn-X&sz=w400"
+  },
+  {
+    "name": "Rose e  Khas",
+    "category": "Beverages & Syrups",
+    "sector": "Restaurant",
+    "subSector": "General",
+    "image": "https://drive.google.com/thumbnail?id=1_2si0dVB2wxE7VvHWlQpzzDUNSclQFmc&sz=w400"
+  },
+  {
+    "name": "Weikfield Must Sauce",
+    "category": "Sauces & Pickles",
+    "sector": "Restaurant",
+    "subSector": "Sauces & Condiments",
+    "image": "https://drive.google.com/thumbnail?id=1_7mfum9Pb90M-PUOgXNJfgenSCBD3Hmj&sz=w400"
+  },
+  {
+    "name": "Biryani Flavour",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Spices & Mixes",
+    "image": "https://drive.google.com/thumbnail?id=1BUk_VA4h8innTh0xHPONCOy-glMtlMaE&sz=w400"
+  },
+  {
+    "name": "Tabasco",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Sauces & Condiments",
+    "image": "https://drive.google.com/thumbnail?id=10F-f7-mSc8syd8Qsbaw5QbS6wqZFh7GM&sz=w400"
+  },
+  {
+    "name": "Khaman Khakla",
+    "category": "Snacks & Papad",
+    "sector": "Bakery",
+    "subSector": "Mixes & Preparations",
+    "image": "https://drive.google.com/thumbnail?id=1c3BF24D0VE4cPCKObhg7VZEPuYdcy8OP&sz=w400"
+  },
+  {
+    "name": "Haldiram Rassagulla",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Sweets & Desserts",
+    "image": "https://drive.google.com/thumbnail?id=1izRDOQLHHroC4XX4bdHAiXaSyDiFxTzp&sz=w400"
+  },
+  {
+    "name": "420 Gulab jamun",
+    "category": "Sauces & Pickles",
+    "sector": "Restaurant",
+    "subSector": "Sweets & Desserts",
+    "image": "https://drive.google.com/thumbnail?id=1LluSsody4zgp2GloEnX0IgU7hR7edS_o&sz=w400"
+  },
+  {
+    "name": "Kimia Dates",
+    "category": "Dry Fruits & Nuts",
+    "sector": "Hotel",
+    "subSector": "Dry Fruits & Nuts",
+    "image": "https://drive.google.com/thumbnail?id=1GV3fgzPjd1U3BRF5OdTNmJ2lT4cVRdnv&sz=w400"
+  },
+  {
+    "name": "Green Chilli Sauce",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Sauces & Condiments",
+    "image": "https://drive.google.com/thumbnail?id=1zH4HFerBcoA6mR4nUyB89Fa4Cne0HIGC&sz=w400"
+  },
+  {
+    "name": "Red Chilli Sauce",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Sauces & Condiments",
+    "image": "https://drive.google.com/thumbnail?id=1NljZ7oVIT6WPxnuzcPZCp7Yo0g08prlB&sz=w400"
+  },
+  {
+    "name": "Dark Soya Sauce",
+    "category": "Sauces & Pickles",
+    "sector": "Restaurant",
+    "subSector": "Sauces & Condiments",
+    "image": "https://drive.google.com/thumbnail?id=10oyvxO5_xtWqlN9UmclxbWmG2x6EBjR8&sz=w400"
+  },
+  {
+    "name": "Tomato Sauce",
+    "category": "Sauces & Pickles",
+    "sector": "Restaurant",
+    "subSector": "Sauces & Condiments",
+    "image": "https://drive.google.com/thumbnail?id=1Pvx59lpfmIMRjM356HY-gvCY3CwnllWC&sz=w400"
+  },
+  {
+    "name": "Chilly Sauce",
+    "category": "Sauces & Pickles",
+    "sector": "Restaurant",
+    "subSector": "Sauces & Condiments",
+    "image": "https://drive.google.com/thumbnail?id=1B70rNr0TzyiktAZ7JjddqZQqEN3VAn4w&sz=w400"
+  },
+  {
+    "name": "Mastard Sauce",
+    "category": "Sauces & Pickles",
+    "sector": "Restaurant",
+    "subSector": "Sauces & Condiments",
+    "image": "https://drive.google.com/thumbnail?id=1TIiOtCnSPJLaGcsuH1-roU6Z7Nh-MMgJ&sz=w400"
+  },
+  {
+    "name": "Len and Perrin Sauce",
+    "category": "Sauces & Pickles",
+    "sector": "Restaurant",
+    "subSector": "Sauces & Condiments",
+    "image": "https://drive.google.com/thumbnail?id=1pcdu8-ygMMpjrVn3HMZ-6veObvbhjJ76&sz=w400"
+  },
+  {
+    "name": "Balsamic Vinegar",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Vinegars & Dressings",
+    "image": "https://drive.google.com/thumbnail?id=1PFv_tjv08TSxHvlXiuc730M0OsmnDik_&sz=w400"
+  },
+  {
+    "name": "Dabar Gulabari",
+    "category": "Others",
+    "sector": "Bakery",
+    "subSector": "Flavorings & Essences",
+    "image": "https://drive.google.com/thumbnail?id=1rY3gskP47tYGqh2xv4xVQwwYFb6oGTbQ&sz=w400"
+  },
+  {
+    "name": "Pomace Olive oil",
+    "category": "Oils & Ghee",
+    "sector": "Restaurant",
+    "subSector": "Cooking Oils",
+    "image": "https://drive.google.com/thumbnail?id=1YcLekil-f-FPSJsSky0LuCHs-Py5Itmh&sz=w400"
+  },
+  {
+    "name": "Dhaniya Powder",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=14ZdpWCWJHojao38dQuyxrJ7xlxBtWr0o&sz=w400"
+  },
+  {
+    "name": "Black Salt Powder",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices & Seasonings",
+    "image": "https://drive.google.com/thumbnail?id=1gLz3g8o7fZXCAX7v9kd1nZ2uhmefKF1G&sz=w400"
+  },
+  {
+    "name": "Dhokla Flour",
+    "category": "Rice & Flour",
+    "sector": "Bakery",
+    "subSector": "Flour & Mixes",
+    "image": "https://drive.google.com/thumbnail?id=1AA55KT1vf2B4mW3AZTHwNOuo1mox0PmR&sz=w400"
+  },
+  {
+    "name": "Peri Peri Seasoning",
+    "category": "Spices & Masalas",
+    "sector": "Cafe",
+    "subSector": "Spices & Seasonings",
+    "image": "https://drive.google.com/thumbnail?id=1xz9GXoeZwjmBPpvcejgmYItehjiav2L1&sz=w400"
+  },
+  {
+    "name": "Weikfield Baking",
+    "category": "Baking",
+    "sector": "Bakery",
+    "subSector": "Baking Ingredients",
+    "image": "https://drive.google.com/thumbnail?id=1fzswiKsoyMs6wSmCyT3MX2ud32TZEJb5&sz=w400"
+  },
+  {
+    "name": "Milk Maid",
+    "category": "Dairy",
+    "sector": "Bakery",
+    "subSector": "Sweeteners & Dairy",
+    "image": "https://drive.google.com/thumbnail?id=1YaIWtAodsTD9t2FVxgIE0LFIETllDFDo&sz=w400"
+  },
+  {
+    "name": "Weikfield Mustard",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1tUfXBXP5Fts_x9Yl_B04m7WNdfCGf5sS&sz=w400"
+  },
+  {
+    "name": "Milky Mist",
+    "category": "Dairy",
+    "sector": "Hotel",
+    "subSector": "Dairy Products",
+    "image": "https://drive.google.com/thumbnail?id=1Ho1VL1xWu7HYm4G2eIhI2U1rzzvC4dKV&sz=w400"
+  },
+  {
+    "name": "Rajwadi Gram Masala",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1hv81JaFLgTJRfQugqzE0DjnkYGIZ_IpF&sz=w400"
+  },
+  {
+    "name": "Lion Dates",
+    "category": "Dry Fruits & Nuts",
+    "sector": "Restaurant",
+    "subSector": "Dry Fruits",
+    "image": "https://drive.google.com/thumbnail?id=1La44VMVry2HdkO7PAnCGWKDj1dzryOcw&sz=w400"
+  },
+  {
+    "name": "Nesle Every Day",
+    "category": "Tea & Coffee",
+    "sector": "Cafe",
+    "subSector": "Dairy/Beverage Additives",
+    "image": "https://drive.google.com/thumbnail?id=12Ibg3dFOTd0XKoQvB4lqroHMgTrgM7TH&sz=w400"
+  },
+  {
+    "name": "Mango Pickle",
+    "category": "Sauces & Pickles",
+    "sector": "Restaurant",
+    "subSector": "Condiments",
+    "image": "https://drive.google.com/thumbnail?id=1vrpWrkJBCV9el8zKTb00HARXYYE5IAwl&sz=w400"
+  },
+  {
+    "name": "Temora mix",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "General",
+    "image": "https://drive.google.com/thumbnail?id=1_trC5RtBIaMEdyJKYwChIIX2fyW15051&sz=w400"
+  },
+  {
+    "name": "Custard Powder",
+    "category": "Spices & Masalas",
+    "sector": "Bakery",
+    "subSector": "Dessert Ingredients",
+    "image": "https://drive.google.com/thumbnail?id=1QObmUJBtR8gZcldfDm50luAN6vBYGBQg&sz=w400"
+  },
+  {
+    "name": "Jaggery",
+    "category": "Sugar & Salt",
+    "sector": "Cafe",
+    "subSector": "Sweeteners",
+    "image": "https://drive.google.com/thumbnail?id=1MJUPb3ERZ4ffd8wc0h1TPrrCsdl9cNH0&sz=w400"
+  },
+  {
+    "name": "Mango Panna",
+    "category": "Beverages & Syrups",
+    "sector": "Cafe",
+    "subSector": "Beverages",
+    "image": "https://drive.google.com/thumbnail?id=13jqxET8QNjTl2g1B3jVa2MnV_c9vjUFA&sz=w400"
+  },
+  {
+    "name": "Potato Starch",
+    "category": "Baking",
+    "sector": "Restaurant",
+    "subSector": "Thickeners/Flour",
+    "image": "https://drive.google.com/thumbnail?id=1sIOBBvej5GERxM3bkSzBaQyy20R8Zk_s&sz=w400"
+  },
+  {
+    "name": "K Mirchi Powder",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1xZxijEh4Yhqz_0a6fPWjkunq4r8UtXtR&sz=w400"
+  },
+  {
+    "name": "Turmeric Powder",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1TvlvuhxfR_3E06Uco5n1p1zPYd8HF8uT&sz=w400"
+  },
+  {
+    "name": "Ghee",
+    "category": "Oils & Ghee",
+    "sector": "Restaurant",
+    "subSector": "Cooking Oils/Fats",
+    "image": "https://drive.google.com/thumbnail?id=1fseqRMkVcjq6p9J3sdYvgYrU4lWXv2Yf&sz=w400"
+  },
+  {
+    "name": "Vinalla",
+    "category": "Others",
+    "sector": "Bakery",
+    "subSector": "Flavorings",
+    "image": "https://drive.google.com/thumbnail?id=1-Dl23_d77XtC1CPS5Yeu4YIIgtNJeKhq&sz=w400"
+  },
+  {
+    "name": "Kewal Gram Masala",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1H1IlZSmiks45e3hClczlyJ6IBTHwEJy7&sz=w400"
+  },
+  {
+    "name": "chinese pepper Masala",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1ztyh4OITCmypGfu4M6K262rNCWU81h7A&sz=w400"
+  },
+  {
+    "name": "cumin",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1Mx7nBZG7RYRc9rUx8LieRCC_uQUtCvHm&sz=w400"
+  },
+  {
+    "name": "Rice Atta",
+    "category": "Rice & Flour",
+    "sector": "Bakery",
+    "subSector": "Flour",
+    "image": "https://drive.google.com/thumbnail?id=1Z8rKgo7Iys9zbCbWgrG1SkdNWRxR3PAW&sz=w400"
+  },
+  {
+    "name": "Dried Noodles",
+    "category": "Pasta & Noodles",
+    "sector": "Restaurant",
+    "subSector": "Pasta/Noodles",
+    "image": "https://drive.google.com/thumbnail?id=1xvbycENx5WDOPo8h7k5X6PLaSss6mulY&sz=w400"
+  },
+  {
+    "name": "Lal Mirch Powder",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1oLjkRJlvwsxbcdx90po1jaRzg0CJX-Pn&sz=w400"
+  },
+  {
+    "name": "Ruchi",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "General",
+    "image": "https://drive.google.com/thumbnail?id=14fvhVU2LPlnZnZ3--tsmVNSFFY2AHfXF&sz=w400"
+  },
+  {
+    "name": "Mustard Oil",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Cooking Oils/Fats",
+    "image": "https://drive.google.com/thumbnail?id=19mWZuwt05FhQgBN90EaGqRSgE6g47-go&sz=w400"
+  },
+  {
+    "name": "Monin ci",
+    "category": "Others",
+    "sector": "Cafe",
+    "subSector": "Syrups/Flavorings",
+    "image": "https://drive.google.com/thumbnail?id=1pHU2ok-ET_HRQnmd6e9etA-zYEAzUqho&sz=w400"
+  },
+  {
+    "name": "Monin BLu",
+    "category": "Others",
+    "sector": "Cafe",
+    "subSector": "Syrups/Flavorings",
+    "image": "https://drive.google.com/thumbnail?id=1QwuT92hlEvZxtQDiCD7egIMnAtgazoVb&sz=w400"
+  },
+  {
+    "name": "monin co",
+    "category": "Others",
+    "sector": "Cafe",
+    "subSector": "Syrups/Flavorings",
+    "image": "https://drive.google.com/thumbnail?id=1BXXaV726iy-4ww-L0oamof4_Z3vXK5RX&sz=w400"
+  },
+  {
+    "name": "Spl Badam P E",
+    "category": "Others",
+    "sector": "Bakery",
+    "subSector": "Nut Products/Ingredients",
+    "image": "https://drive.google.com/thumbnail?id=1KIX225ClO79Y4wp5iIc66JvPqLELpU1T&sz=w400"
+  },
+  {
+    "name": "Boost",
+    "category": "Tea & Coffee",
+    "sector": "Cafe",
+    "subSector": "Beverage Mixes",
+    "image": "https://drive.google.com/thumbnail?id=1pjtdo1ONH8A9HIDrX3QZS15jchJgqRqe&sz=w400"
+  },
+  {
+    "name": "Peanut Butter",
+    "category": "Oils & Ghee",
+    "sector": "Cafe",
+    "subSector": "Spreads/Ingredients",
+    "image": "https://drive.google.com/thumbnail?id=19oZxrFjbivlIUt45S4hkQl4iURtZA18B&sz=w400"
+  },
+  {
+    "name": "Coconut Milk",
+    "category": "Dairy",
+    "sector": "Restaurant",
+    "subSector": "Dairy Alternatives/Ingredients",
+    "image": "https://drive.google.com/thumbnail?id=1rAdSaYIbDAm0PSQA-i2acP8TI3eDPcTB&sz=w400"
+  },
+  {
+    "name": "Sweet Corn Kernel",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Vegetables (Frozen/Canned)",
+    "image": "https://drive.google.com/thumbnail?id=1Fm9iAKs48oTygzgPfu5K8r8J2JXBQP_p&sz=w400"
+  },
+  {
+    "name": "Fruit Cocktail",
+    "category": "Dry Fruits & Nuts",
+    "sector": "Restaurant",
+    "subSector": "Canned Fruits",
+    "image": "https://drive.google.com/thumbnail?id=1Ry-WIU6Aw-AxhRO0KilcmgaEJ2mE4aMt&sz=w400"
+  },
+  {
+    "name": "Lychee",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Fruits (Fresh/Canned)",
+    "image": "https://drive.google.com/thumbnail?id=1TCTnbcsOSNRXKtemlcMSjGdKlYe6B_wW&sz=w400"
+  },
+  {
+    "name": "Chai Patti",
+    "category": "Tea & Coffee",
+    "sector": "Cafe",
+    "subSector": "Tea",
+    "image": "https://drive.google.com/thumbnail?id=1WgW2JQjU6sEvPh-SkpfLahhmFnE7ht5-&sz=w400"
+  },
+  {
+    "name": "Masala Peanuts",
+    "category": "Spices & Masalas",
+    "sector": "Cafe",
+    "subSector": "Snacks",
+    "image": "https://drive.google.com/thumbnail?id=1IuW4cikKxV_UM7QQOi8mDrYsO5l0M_30&sz=w400"
+  },
+  {
+    "name": "Pistachi Nuts",
+    "category": "Dry Fruits & Nuts",
+    "sector": "Bakery",
+    "subSector": "Nuts",
+    "image": "https://drive.google.com/thumbnail?id=169cBkePcPnwCcufNAtLvynQf2m5uloiK&sz=w400"
+  },
+  {
+    "name": "Masala Kaju",
+    "category": "Spices & Masalas",
+    "sector": "Cafe",
+    "subSector": "Snacks",
+    "image": "https://drive.google.com/thumbnail?id=14iwu5NCVuV9Km3vFYIco63duM2DhhX0b&sz=w400"
+  },
+  {
+    "name": "Pipe FRYUMS",
+    "category": "Snacks & Papad",
+    "sector": "Canteen",
+    "subSector": "Snacks",
+    "image": "https://drive.google.com/thumbnail?id=1nRTtzJNrFYO56UJyz30RNqPJB3S8bphz&sz=w400"
+  },
+  {
+    "name": "Bat Shape Fryums",
+    "category": "Snacks & Papad",
+    "sector": "Canteen",
+    "subSector": "Snacks",
+    "image": "https://drive.google.com/thumbnail?id=14AWX5yW3UFuWP1yCEPskDprSBH_aziQ0&sz=w400"
+  },
+  {
+    "name": "Anjeer",
+    "category": "Dry Fruits & Nuts",
+    "sector": "Restaurant",
+    "subSector": "Dry Fruits",
+    "image": "https://drive.google.com/thumbnail?id=1iwZC96QS5_X3oPq2Fu-Miv8I1E0G56lq&sz=w400"
+  },
+  {
+    "name": "Pani Puri Peanuts",
+    "category": "Dry Fruits & Nuts",
+    "sector": "Restaurant",
+    "subSector": "Ingredients",
+    "image": "https://drive.google.com/thumbnail?id=1RH9OqhYjhHjsiqkynghTa1IKWYWuxXxH&sz=w400"
+  },
+  {
+    "name": "Cloves Powder",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1vQ95HL865sjN6Uac5bZoVeqWvhs2RMaY&sz=w400"
+  },
+  {
+    "name": "Soan Papri",
+    "category": "Sweets",
+    "sector": "Bakery",
+    "subSector": "Sweets/Desserts",
+    "image": "https://drive.google.com/thumbnail?id=1-MHd-ZaJdxrFcCstvG5Ut5PZnp3iZVeq&sz=w400"
+  },
+  {
+    "name": "Green Chilli Peanuts",
+    "category": "Spices & Masalas",
+    "sector": "Cafe",
+    "subSector": "Snacks",
+    "image": "https://drive.google.com/thumbnail?id=16G78ZFLhg75We47myAicMhIqGCUSin9W&sz=w400"
+  },
+  {
+    "name": "Onion Powder",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=171ZisM6Uno-eEE-_Qtiw2B-cT0IKl77c&sz=w400"
+  },
+  {
+    "name": "Mong Tawa Chilla",
+    "category": "Pulses & Dals",
+    "sector": "Restaurant",
+    "subSector": "Instant Mixes",
+    "image": "https://drive.google.com/thumbnail?id=1IRRN4tXfXgQ_izNGLzL_oYZ-pVoKmqUC&sz=w400"
+  },
+  {
+    "name": "Garlic Powder",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1TN8RQjvlW14Vek9InyKTIm1ENSo7BQ6P&sz=w400"
+  },
+  {
+    "name": "Arborio Rice",
+    "category": "Rice & Flour",
+    "sector": "Restaurant",
+    "subSector": "Rice",
+    "image": "https://drive.google.com/thumbnail?id=1TQnGQRqvt1xSjTRMh02sjppRy9gkNHen&sz=w400"
+  },
+  {
+    "name": "Taj Mahal Tea",
+    "category": "Others",
+    "sector": "Cafe",
+    "subSector": "Tea",
+    "image": "https://drive.google.com/thumbnail?id=1uiSBO8OnnGE0Cf70fw2KIMfugqAtFDM2&sz=w400"
+  },
+  {
+    "name": "Mong Vajjia",
+    "category": "Pulses & Dals",
+    "sector": "Restaurant",
+    "subSector": "Instant Mixes",
+    "image": "https://drive.google.com/thumbnail?id=1v-J2jiYJwHNoaVuMUq9HbjORiwU4WMpJ&sz=w400"
+  },
+  {
+    "name": "Wheat Flakes",
+    "category": "Rice & Flour",
+    "sector": "Cafe",
+    "subSector": "Breakfast Items",
+    "image": "https://drive.google.com/thumbnail?id=12JmCrjuk9sfx7fHcaPUTNwGSGnqH6kZk&sz=w400"
+  },
+  {
+    "name": "Arborio",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Rice",
+    "image": "https://drive.google.com/thumbnail?id=1A2VeIbt3gY5ojhtkXqVTuhu2zPOj84eu&sz=w400"
+  },
+  {
+    "name": "Cahews n",
+    "category": "Dry Fruits & Nuts",
+    "sector": "Restaurant",
+    "subSector": "Nuts",
+    "image": "https://drive.google.com/thumbnail?id=1EnRLmk--oVfFQn9-_FKlBP1-y02xwsqP&sz=w400"
+  },
+  {
+    "name": "Pine Nuts",
+    "category": "Dry Fruits & Nuts",
+    "sector": "Restaurant",
+    "subSector": "Nuts",
+    "image": "https://drive.google.com/thumbnail?id=1Gt-7StgN9Ctr8cTsLZHYIF9zRP4CuiAk&sz=w400"
+  },
+  {
+    "name": "Plum Sauce",
+    "category": "Sauces & Pickles",
+    "sector": "Restaurant",
+    "subSector": "Sauces",
+    "image": "https://drive.google.com/thumbnail?id=1J-CVUc9Hk6n2h7Lys7FKSiDPTiu4BLKV&sz=w400"
+  },
+  {
+    "name": "Platinium Almonds",
+    "category": "Dry Fruits & Nuts",
+    "sector": "Restaurant",
+    "subSector": "Nuts",
+    "image": "https://drive.google.com/thumbnail?id=1OY9H-XiJHj2fGaa3vOXX747NnAfC0tYT&sz=w400"
+  },
+  {
+    "name": "Missi Roti Atta",
+    "category": "Rice & Flour",
+    "sector": "Restaurant",
+    "subSector": "Flour & Grains",
+    "image": "https://drive.google.com/thumbnail?id=1OpdPjFiqtIUEIFi902PE9pq7IHddyh7N&sz=w400"
+  },
+  {
+    "name": "Roasted Makhana",
+    "category": "Dry Fruits & Nuts",
+    "sector": "Restaurant",
+    "subSector": "Dry Fruits",
+    "image": "https://drive.google.com/thumbnail?id=1Wmq-5ckWlVSJZa5GlyEfAFfDO7lTrkcO&sz=w400"
+  },
+  {
+    "name": "Pista Eliachi",
+    "category": "Dry Fruits & Nuts",
+    "sector": "Restaurant",
+    "subSector": "Dry Fruits & Flavoring",
+    "image": "https://drive.google.com/thumbnail?id=1ZWXpQuVnDcZBpoBidyd9Pru5yCzJNyap&sz=w400"
+  },
+  {
+    "name": "Almonds",
+    "category": "Dry Fruits & Nuts",
+    "sector": "Restaurant",
+    "subSector": "Nuts",
+    "image": "https://drive.google.com/thumbnail?id=1ZqryIcHRzI9XGvTlseZHPrPPy2psmiEY&sz=w400"
+  },
+  {
+    "name": "Nuts Delight",
+    "category": "Dry Fruits & Nuts",
+    "sector": "Restaurant",
+    "subSector": "Nuts",
+    "image": "https://drive.google.com/thumbnail?id=1cxBJ72hs3O3Wv2uPWSDxO0gANdKrX9Te&sz=w400"
+  },
+  {
+    "name": "Chilgoza",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Nuts",
+    "image": "https://drive.google.com/thumbnail?id=1ergc9o4nQSZvxghPM51ahNjvB6JK_P8a&sz=w400"
+  },
+  {
+    "name": "Cashew",
+    "category": "Dry Fruits & Nuts",
+    "sector": "Restaurant",
+    "subSector": "Nuts",
+    "image": "https://drive.google.com/thumbnail?id=1qhVRp45ndvjgWSQ1EbY9hytgTPaVM8cq&sz=w400"
+  },
+  {
+    "name": "Almond Flakes",
+    "category": "Dry Fruits & Nuts",
+    "sector": "Bakery",
+    "subSector": "Baking Ingredients",
+    "image": "https://drive.google.com/thumbnail?id=1sbirAQf5EShbN_Zbh9chdObXY_DIqnDD&sz=w400"
+  },
+  {
+    "name": "DF daily Farm",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "General",
+    "image": "https://drive.google.com/thumbnail?id=1FjURCRmBMFOBxsysyNesx0hRr-8CbCCe&sz=w400"
+  },
+  {
+    "name": "Veg Sauya Cheeps stinks",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Snacks",
+    "image": "https://drive.google.com/thumbnail?id=1MLJ07RP6RKIUboEfrYUHg0JjAWEacpbu&sz=w400"
+  },
+  {
+    "name": "Chicken Powder",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Seasonings",
+    "image": "https://drive.google.com/thumbnail?id=1NC-2v6jpg2Xme05boXZhbS2vIcOkHNGU&sz=w400"
+  },
+  {
+    "name": "Fruit Jam",
+    "category": "Sauces & Pickles",
+    "sector": "Cafe",
+    "subSector": "Spreads",
+    "image": "https://drive.google.com/thumbnail?id=1Oynwy93pgOzsMubX5E5TH6ewBQL3XhT4&sz=w400"
+  },
+  {
+    "name": "Penne Riggate",
+    "category": "Pasta & Noodles",
+    "sector": "Restaurant",
+    "subSector": "Pasta",
+    "image": "https://drive.google.com/thumbnail?id=1T62ug_o_3xvHzzegpVttPjBhz3gn02pc&sz=w400"
+  },
+  {
+    "name": "Hot Chilli Sauce",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Sauces",
+    "image": "https://drive.google.com/thumbnail?id=1Ulj_oXxJmTASqluPbUAVuZ47jnlhUTZZ&sz=w400"
+  },
+  {
+    "name": "Bru",
+    "category": "Tea & Coffee",
+    "sector": "Cafe",
+    "subSector": "Beverages",
+    "image": "https://drive.google.com/thumbnail?id=1_BDOjvIEPb5sV3JRMyYZEpam2SqNc2zd&sz=w400"
+  },
+  {
+    "name": "peri peri sauce bottle",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Sauces",
+    "image": "https://drive.google.com/thumbnail?id=1agDVCPt-JcCc0EPFUpAZI9F-r_d8kduu&sz=w400"
+  },
+  {
+    "name": "Punjabi Pickle",
+    "category": "Sauces & Pickles",
+    "sector": "Restaurant",
+    "subSector": "Pickles",
+    "image": "https://drive.google.com/thumbnail?id=1akEypRz4j3FsyONEXmky1n0L5vW6nCAi&sz=w400"
+  },
+  {
+    "name": "Kali kismis",
+    "category": "Dry Fruits & Nuts",
+    "sector": "Restaurant",
+    "subSector": "Dry Fruits",
+    "image": "https://drive.google.com/thumbnail?id=1cWZFK3hEs8RyakubNvNb0jHd6hRxdPyv&sz=w400"
+  },
+  {
+    "name": "Vermichelli",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Pasta",
+    "image": "https://drive.google.com/thumbnail?id=1g3M3NxagpW4bYP2jwv15cfHL4Gw6c-XG&sz=w400"
+  },
+  {
+    "name": "Equal Classic",
+    "category": "Others",
+    "sector": "Cafe",
+    "subSector": "Sweeteners",
+    "image": "https://drive.google.com/thumbnail?id=1iVBB4fZ-EiN-hqE6igfaqK5APqZT8e7B&sz=w400"
+  },
+  {
+    "name": "Idli Mix",
+    "category": "Rice & Flour",
+    "sector": "Restaurant",
+    "subSector": "Ready Mixes",
+    "image": "https://drive.google.com/thumbnail?id=1k3JwuwXHOztnPcxvviZlx2kOdvbf8_7W&sz=w400"
+  },
+  {
+    "name": "Dates",
+    "category": "Dry Fruits & Nuts",
+    "sector": "Restaurant",
+    "subSector": "Dry Fruits",
+    "image": "https://drive.google.com/thumbnail?id=1zl7RYrwegNXeCSk52I0wDDhUxsQqRWNG&sz=w400"
+  },
+  {
+    "name": "orange bits",
+    "category": "Others",
+    "sector": "Bakery",
+    "subSector": "Candied Fruits",
+    "image": "https://drive.google.com/thumbnail?id=10nMEWH-ZqZpjhQJ9eQtepSqxGDTNSvaT&sz=w400"
+  },
+  {
+    "name": "safron",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=17Yk2X7NUoarwSG6q8TCa2adkdhPIBbPN&sz=w400"
+  },
+  {
+    "name": "Pitted Prune",
+    "category": "Dry Fruits & Nuts",
+    "sector": "Restaurant",
+    "subSector": "Dry Fruits",
+    "image": "https://drive.google.com/thumbnail?id=1BJ9R4-wbBK03YPS9q8dNkyKIO8WQ7f75&sz=w400"
+  },
+  {
+    "name": "Black Raisins",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Dry Fruits",
+    "image": "https://drive.google.com/thumbnail?id=1TOevNPzBerFHTQA8OsZM_SVlJo_BHqU7&sz=w400"
+  },
+  {
+    "name": "Biscoff",
+    "category": "Snacks & Papad",
+    "sector": "Cafe",
+    "subSector": "Biscuits",
+    "image": "https://drive.google.com/thumbnail?id=1Vvr7FAdGEFi4OAqYB7o2IXfNr9Bu4Jn1&sz=w400"
+  },
+  {
+    "name": "Crankeries",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Snacks",
+    "image": "https://drive.google.com/thumbnail?id=1WmJjuMJG6iwXqyh5KxEvJ65x4krnH6bo&sz=w400"
+  },
+  {
+    "name": "Tutti Fruity R",
+    "category": "Dry Fruits & Nuts",
+    "sector": "Bakery",
+    "subSector": "Candied Fruits",
+    "image": "https://drive.google.com/thumbnail?id=1XHyAwc3xcnpUjasV_32hpx8SwKLUngE2&sz=w400"
+  },
+  {
+    "name": "Sriracha Sauce",
+    "category": "Sauces & Pickles",
+    "sector": "Restaurant",
+    "subSector": "Sauces",
+    "image": "https://drive.google.com/thumbnail?id=1ZbLQn3PJP-7LGNKp1dyoxRvouGJ_hmRd&sz=w400"
+  },
+  {
+    "name": "Aromat Powder",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Seasonings",
+    "image": "https://drive.google.com/thumbnail?id=1Zq_T6pi1Mjf0atTYVN6Ka_YTEfKvvqmK&sz=w400"
+  },
+  {
+    "name": "Tutti Fruity G",
+    "category": "Dry Fruits & Nuts",
+    "sector": "Bakery",
+    "subSector": "Candied Fruits",
+    "image": "https://drive.google.com/thumbnail?id=1bzp9RVA9jm_IfeMU9CDo80BhNGlN2YeP&sz=w400"
+  },
+  {
+    "name": "Javitra mauce Masala",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1-8iZueETTofpH8PqvMUmX0xsrrWKIvaI&sz=w400"
+  },
+  {
+    "name": "Star Podwer",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1UpDyyf6_v-QN3wbQNKr-ri-c43dv6Zw0&sz=w400"
+  },
+  {
+    "name": "Badam mouth Freshner",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Mouth Fresheners",
+    "image": "https://drive.google.com/thumbnail?id=1_AW92wJ4WT-oC-bEK9lhK17Mi1ndattc&sz=w400"
+  },
+  {
+    "name": "Nutmec Powder",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1pPqBP5_PQqjEhtecJUGRUzmqhBIR5rgM&sz=w400"
+  },
+  {
+    "name": "Tutti Fruiti",
+    "category": "Dry Fruits & Nuts",
+    "sector": "Bakery",
+    "subSector": "Candied Fruits",
+    "image": "https://drive.google.com/thumbnail?id=1y_TLt_BpH5d2Glv2U8MohHKS7XaodUoa&sz=w400"
+  },
+  {
+    "name": "White Peas",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Pulses",
+    "image": "https://drive.google.com/thumbnail?id=1LNTRsm4UbyTcLSjyDZsLeLgN-jr_sREA&sz=w400"
+  },
+  {
+    "name": "Sabit Mong",
+    "category": "Pulses & Dals",
+    "sector": "Restaurant",
+    "subSector": "Pulses",
+    "image": "https://drive.google.com/thumbnail?id=1YB6Lzgr2w63EaBbenKDLuRve3ZxFkCth&sz=w400"
+  },
+  {
+    "name": "Coconut Pow",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Ingredients",
+    "image": "https://drive.google.com/thumbnail?id=1EFYbr7rb54r9kcrb6gDjgkOh3Z1UTups&sz=w400"
+  },
+  {
+    "name": "Rai",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1BVcvfZf2SmXi1kD22SsFYzNGn_VBDJTe&sz=w400"
+  },
+  {
+    "name": "Dhaniya Pow",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1EUdGfVmpVg-9xltWz7qLF914cY3Dy3l7&sz=w400"
+  },
+  {
+    "name": "Mirchi Pow",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1UAMQh6rRFUWCTCwFqe2c8zuaCPo8J82E&sz=w400"
+  },
+  {
+    "name": "Silver Balls",
+    "category": "Others",
+    "sector": "Bakery",
+    "subSector": "Decorations",
+    "image": "https://drive.google.com/thumbnail?id=1iWhagyUQ1ZdHxnMQCy7nrxLkYDFP8tjE&sz=w400"
+  },
+  {
+    "name": "Chat Masala",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=13L6yxyO4xdSr1Cb5SIcBqepHZGpClMAO&sz=w400"
+  },
+  {
+    "name": "Chana",
+    "category": "Pulses & Dals",
+    "sector": "Restaurant",
+    "subSector": "Pulses",
+    "image": "https://drive.google.com/thumbnail?id=1yaU2rNwUuH2e_g07_IPlj2zfUT7qjBmG&sz=w400"
+  },
+  {
+    "name": "Imly",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Spices & Condiments",
+    "image": "https://drive.google.com/thumbnail?id=1O_2tAsbBF1UDMfRRefeYyv1MY1p5eI8Q&sz=w400"
+  },
+  {
+    "name": "Kopra",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Dry Fruits & Nuts",
+    "image": "https://drive.google.com/thumbnail?id=1TIZ5JYdV-VXyS7hwMIQNl1mm3IOPSDtJ&sz=w400"
+  },
+  {
+    "name": "Eathing Soda",
+    "category": "Baking",
+    "sector": "Restaurant",
+    "subSector": "General",
+    "image": "https://drive.google.com/thumbnail?id=1ijYvxRYOayHvX5DG4TVVxDz7zvSN1UXC&sz=w400"
+  },
+  {
+    "name": "Pili Rai",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1BCifEbgnNmjdiS-LP9EVy0zSlSPohfNQ&sz=w400"
+  },
+  {
+    "name": "Curd Chilly",
+    "category": "Dairy",
+    "sector": "Restaurant",
+    "subSector": "Condiments",
+    "image": "https://drive.google.com/thumbnail?id=1FZEhFwljqkB_hMy5JXLibcgdE3E8WYgd&sz=w400"
+  },
+  {
+    "name": "Kabab Chini",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1cK_yn-M7z1xZeCunlJ0fM61_zYPnJFhQ&sz=w400"
+  },
+  {
+    "name": "Idly Karampuri",
+    "category": "Rice & Flour",
+    "sector": "Restaurant",
+    "subSector": "Spice Mixes",
+    "image": "https://drive.google.com/thumbnail?id=1CcTZFm_8LUeg6PcwyadkDKGAZKYKptYz&sz=w400"
+  },
+  {
+    "name": "Besan",
+    "category": "Rice & Flour",
+    "sector": "Restaurant",
+    "subSector": "Flour",
+    "image": "https://drive.google.com/thumbnail?id=1U9MfDPiJ4PZ_4BHXIfp9zDnxUO97fDR9&sz=w400"
+  },
+  {
+    "name": "Badam",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Dry Fruits & Nuts",
+    "image": "https://drive.google.com/thumbnail?id=1A_w2kkD7yhT_akKz7mbXD1Qrv_vhLsZC&sz=w400"
+  },
+  {
+    "name": "Gram Masal S",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Spice Mixes",
+    "image": "https://drive.google.com/thumbnail?id=1RmzYWTcvOa-emj7bgi_9e3vge_gcJqBp&sz=w400"
+  },
+  {
+    "name": "Gram Masala L",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spice Mixes",
+    "image": "https://drive.google.com/thumbnail?id=1DYu44Iz1ml-BkQI3z7VtEe3fLG03X2cL&sz=w400"
+  },
+  {
+    "name": "Bhagar",
+    "category": "Rice & Flour",
+    "sector": "Restaurant",
+    "subSector": "Grains & Millets",
+    "image": "https://drive.google.com/thumbnail?id=1OxOY0Djd6mIPqkgAfgj3Ij6NYyXBP-KE&sz=w400"
+  },
+  {
+    "name": "Jeera Powdeer",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1vuawktRmfUbTFqnq8zGVupPJZEWmMZin&sz=w400"
+  },
+  {
+    "name": "Lychee Crush",
+    "category": "Beverages & Syrups",
+    "sector": "Cafe",
+    "subSector": "Beverage Concentrates",
+    "image": "https://drive.google.com/thumbnail?id=13q0AINQIIlAhuXVJqOZATOYmg-7x4zju&sz=w400"
+  },
+  {
+    "name": "LG",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "General",
+    "image": "https://drive.google.com/thumbnail?id=157FjIvTDi0Py1Z4pUBSPKOpBvniAB9_p&sz=w400"
+  },
+  {
+    "name": "Sri Haldi Powder",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1g2oGX50EIY_exW4ReURl09B9UGgHlK35&sz=w400"
+  },
+  {
+    "name": "Furtune Oil",
+    "category": "Oils & Ghee",
+    "sector": "Restaurant",
+    "subSector": "Cooking Oil",
+    "image": "https://drive.google.com/thumbnail?id=1_chDVPEciZavRLi-bniPpJUsg1jdheEt&sz=w400"
+  },
+  {
+    "name": "Black Pepper Sachet",
+    "category": "Spices & Masalas",
+    "sector": "Hotel",
+    "subSector": "Condiments",
+    "image": "https://drive.google.com/thumbnail?id=1qCdJNaJUmHNXQfbqnMAnl0HbcueKGaiX&sz=w400"
+  },
+  {
+    "name": "Tajmahal Gulkhand",
+    "category": "Beverages & Syrups",
+    "sector": "Restaurant",
+    "subSector": "Sweets & Preserves",
+    "image": "https://drive.google.com/thumbnail?id=1hfc6jOfqLbbSWqizyb0KPE87af_zZL7a&sz=w400"
+  },
+  {
+    "name": "Guruji Kesaria",
+    "category": "Others",
+    "sector": "Cafe",
+    "subSector": "Beverage Concentrates",
+    "image": "https://drive.google.com/thumbnail?id=1XBcEVJKET2vOT_6cHz4rwW8I1wRnssyQ&sz=w400"
+  },
+  {
+    "name": "Malas Mango Crush",
+    "category": "Beverages & Syrups",
+    "sector": "Cafe",
+    "subSector": "Beverage Concentrates",
+    "image": "https://drive.google.com/thumbnail?id=1ssUyOZbIfyY-Og3wLMzB59v1k5H060d0&sz=w400"
+  },
+  {
+    "name": "Manpasand Bhagar",
+    "category": "Rice & Flour",
+    "sector": "Restaurant",
+    "subSector": "Grains & Millets",
+    "image": "https://drive.google.com/thumbnail?id=1U8gfJAWKY9w_JdBOU0Nk5ZsMIUpUxp-q&sz=w400"
+  },
+  {
+    "name": "Sabu Sabu",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Grains & Millets",
+    "image": "https://drive.google.com/thumbnail?id=1jHvJQu616KSCpbPwd8zGWapK5NA1BYcn&sz=w400"
+  },
+  {
+    "name": "Badshah Masala",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spice Mixes",
+    "image": "https://drive.google.com/thumbnail?id=16WAoJIXHRvEuoRbW8gBLCjBAefu5tt1V&sz=w400"
+  },
+  {
+    "name": "Everest Chaat Masala",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spice Mixes",
+    "image": "https://drive.google.com/thumbnail?id=1ntw67kGr5A01gUdM-9ALRPaA1WagqU7s&sz=w400"
+  },
+  {
+    "name": "Doda Elachi",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1jfTVh_vjBX4RMItmn_YlE2rLBH5Tk9Ub&sz=w400"
+  },
+  {
+    "name": "Glucon D",
+    "category": "Others",
+    "sector": "Canteen",
+    "subSector": "Health Drinks",
+    "image": "https://drive.google.com/thumbnail?id=1B9RB4muZYD3EbQQEKZ-y8kO1ZwxDEyQI&sz=w400"
+  },
+  {
+    "name": "T Plus Masala",
+    "category": "Spices & Masalas",
+    "sector": "Cafe",
+    "subSector": "Spice Mixes",
+    "image": "https://drive.google.com/thumbnail?id=1uK8hZ1xa8ilbeauIJemQtf5xCMrxdWlr&sz=w400"
+  },
+  {
+    "name": "Rai Powder",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1J53JoQrLUs2FKvmsCwXMK5A-Obrax4XN&sz=w400"
+  },
+  {
+    "name": "Chetan Coconut Powder",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Baking & Cooking Ingredients",
+    "image": "https://drive.google.com/thumbnail?id=1BPHYVQXtGbEgdeql3Vb1lCooI-D86bF7&sz=w400"
+  },
+  {
+    "name": "Rock Salt",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Salt",
+    "image": "https://drive.google.com/thumbnail?id=1HjS-sbL0FNyioSoooopxBW_bmstH9zaG&sz=w400"
+  },
+  {
+    "name": "Lal Mirchi Powder",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1TrlpjYwwti6FXAQSyWM7etvP6MHKydKP&sz=w400"
+  },
+  {
+    "name": "Sukh Mukh",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Mouth Fresheners",
+    "image": "https://drive.google.com/thumbnail?id=1IbDfZ6HIlA7i04hA9jOeleMozMtZPrg6&sz=w400"
+  },
+  {
+    "name": "Marathi Muga",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Pulses & Dals",
+    "image": "https://drive.google.com/thumbnail?id=11kNEZuPQtsOzgYAVAVNtDhThN6bOn3oY&sz=w400"
+  },
+  {
+    "name": "Kismish",
+    "category": "Dry Fruits & Nuts",
+    "sector": "Restaurant",
+    "subSector": "Dry Fruits & Nuts",
+    "image": "https://drive.google.com/thumbnail?id=1BA0mjcV1h7La5xqda0yIOI7UEGXnUmof&sz=w400"
+  },
+  {
+    "name": "Kalojni",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1gM4vDfNr5THEWdWjEUT75HfpUUxglRKX&sz=w400"
+  },
+  {
+    "name": "W Tilli",
+    "category": "Seeds",
+    "sector": "Restaurant",
+    "subSector": "Spices & Seeds",
+    "image": "https://drive.google.com/thumbnail?id=10TJMQQFky8bFeZo3uTpOAGEq4VYaDbbq&sz=w400"
+  },
+  {
+    "name": "Methi",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1m3mCIFddcPMpq1i6buwc5AmAFvo1W1oW&sz=w400"
+  },
+  {
+    "name": "C Mirchi",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1Kpx1ULIJ0TvBeR9szDqVB4AKSYrrW35b&sz=w400"
+  },
+  {
+    "name": "Loung",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1CZXWeR9Lvc26L8kYl5PP0L66ICiuDi5a&sz=w400"
+  },
+  {
+    "name": "Tejpata",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1mA3XloD4V9HBhh5IKXiAQUn_kcA2T9aO&sz=w400"
+  },
+  {
+    "name": "Ajwain",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1FOnpKSW_SXH0iq84JOer6ZJdis_xcdCn&sz=w400"
+  },
+  {
+    "name": "White Pepper",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=178aE1iEvsznSze7BEnQ0cuiz-hPVepWH&sz=w400"
+  },
+  {
+    "name": "P Phool",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1qos2QZ7xCMKte6ph_0Qe_kWIxU2nH0HY&sz=w400"
+  },
+  {
+    "name": "Gundu",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1GVIEnZYCDSwT6zwsZKXo4h43_MsG02Fx&sz=w400"
+  },
+  {
+    "name": "Masoor Whole",
+    "category": "Pulses & Dals",
+    "sector": "Restaurant",
+    "subSector": "Pulses & Dals",
+    "image": "https://drive.google.com/thumbnail?id=1dpF_bg3Az89dVg9pCrnrESYovdjFQhPB&sz=w400"
+  },
+  {
+    "name": "Masoor Dal",
+    "category": "Pulses & Dals",
+    "sector": "Restaurant",
+    "subSector": "Pulses & Dals",
+    "image": "https://drive.google.com/thumbnail?id=16QmjpKx147kFBtwBX9KQpBcDy_Clp0Y0&sz=w400"
+  },
+  {
+    "name": "Barley",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Grains & Millets",
+    "image": "https://drive.google.com/thumbnail?id=1KCF2Q0faTCU_fe-gCco2cyc7hWI4vUIP&sz=w400"
+  },
+  {
+    "name": "K Chana Spl",
+    "category": "Pulses & Dals",
+    "sector": "Restaurant",
+    "subSector": "Pulses & Dals",
+    "image": "https://drive.google.com/thumbnail?id=1AS2CCHUJVQruL30-n7CAITgZpJw-jOhk&sz=w400"
+  },
+  {
+    "name": "Sabja",
+    "category": "Seeds",
+    "sector": "Cafe",
+    "subSector": "Beverage Ingredients",
+    "image": "https://drive.google.com/thumbnail?id=11QN_MuOzUUgz2HWjNlkQxYMkvqW37soi&sz=w400"
+  },
+  {
+    "name": "Gundu Split",
+    "category": "Rice & Flour",
+    "sector": "Restaurant",
+    "subSector": "Pulses",
+    "image": "https://drive.google.com/thumbnail?id=10Z3Sbim94rmTfjID_4ZFNhGEomd_1Ppn&sz=w400"
+  },
+  {
+    "name": "White Til",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Seeds",
+    "image": "https://drive.google.com/thumbnail?id=1DSkp2kD_STOr7XhwUZKG-VgnCr5DHVl2&sz=w400"
+  },
+  {
+    "name": "Kaju 8pcs",
+    "category": "Dry Fruits & Nuts",
+    "sector": "Restaurant",
+    "subSector": "Nuts",
+    "image": "https://drive.google.com/thumbnail?id=1pP9du9AN0RnXiF7haLspH9-II3TLwi_i&sz=w400"
+  },
+  {
+    "name": "Kaju 4pcs",
+    "category": "Dry Fruits & Nuts",
+    "sector": "Restaurant",
+    "subSector": "Nuts",
+    "image": "https://drive.google.com/thumbnail?id=1op9gGJ8SG_25mC2Fg6AgKt9_5_Jo9KqL&sz=w400"
+  },
+  {
+    "name": "Kaju 12pcs",
+    "category": "Dry Fruits & Nuts",
+    "sector": "Restaurant",
+    "subSector": "Nuts",
+    "image": "https://drive.google.com/thumbnail?id=1k-v5MyxNy6zIXUVbvNoIfetrxZYOkOjT&sz=w400"
+  },
+  {
+    "name": "Pista",
+    "category": "Dry Fruits & Nuts",
+    "sector": "Restaurant",
+    "subSector": "Nuts",
+    "image": "https://drive.google.com/thumbnail?id=1XvOrWOdE4wjvuG88N1R_o4PHoKi0b4XR&sz=w400"
+  },
+  {
+    "name": "SF Seads",
+    "category": "Others",
+    "sector": "Cafe",
+    "subSector": "Seeds",
+    "image": "https://drive.google.com/thumbnail?id=1tEJwBi2e98hx65InALOp4zIrMR0yzDlx&sz=w400"
+  },
+  {
+    "name": "Nimbustand",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Flavoring",
+    "image": "https://drive.google.com/thumbnail?id=1nlA1dJSalIj5KKQk0gpObkqhzZicu0rs&sz=w400"
+  },
+  {
+    "name": "Rajrira",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Grains",
+    "image": "https://drive.google.com/thumbnail?id=1LM3IbOSqGSRZUhZTLvNe8FAH5a81kyT-&sz=w400"
+  },
+  {
+    "name": "Haldi Pow",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1C2hKBDdD46KKWIjUYAG6I-BexuBsbwK5&sz=w400"
+  },
+  {
+    "name": "S Mirchi",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1EccDWUSz2jm-VAXN97Mn13dqfFIfOE1d&sz=w400"
+  },
+  {
+    "name": "Dalchini",
+    "category": "Pulses & Dals",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1VZ2TYfxA8xYdX8dXp7SryiREyXxhFl6X&sz=w400"
+  },
+  {
+    "name": "Chat Papadi",
+    "category": "Snacks & Papad",
+    "sector": "Restaurant",
+    "subSector": "Chaat Ingredients",
+    "image": "https://drive.google.com/thumbnail?id=1WjZnagxjrBZgHw6rJuuvahF1OeHx8ZHm&sz=w400"
+  },
+  {
+    "name": "Kukmas",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "General",
+    "image": "https://drive.google.com/thumbnail?id=1gtwuSQ5WZ-5xlexzJbGcW2CMlF1Mtnyn&sz=w400"
+  },
+  {
+    "name": "Khurbani",
+    "category": "Dry Fruits & Nuts",
+    "sector": "Restaurant",
+    "subSector": "Dried Fruits",
+    "image": "https://drive.google.com/thumbnail?id=1b8ry8LuzbaeZaBn3Na0GYIZf5RKu_t-s&sz=w400"
+  },
+  {
+    "name": "Javitri Spl",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1Aa_E--_jkuBbiaWeHAeTFWS1f8Nz9nFq&sz=w400"
+  },
+  {
+    "name": "Meal Maker",
+    "category": "Others",
+    "sector": "Canteen",
+    "subSector": "Protein Substitutes",
+    "image": "https://drive.google.com/thumbnail?id=1h9dZNC9nyrJT4zOrz92a5KzjEn8MNu9B&sz=w400"
+  },
+  {
+    "name": "Urad Dal",
+    "category": "Pulses & Dals",
+    "sector": "Restaurant",
+    "subSector": "Pulses",
+    "image": "https://drive.google.com/thumbnail?id=1FMUAy-DVQyvhWGeanXD1qSFJSFpMMo2_&sz=w400"
+  },
+  {
+    "name": "Mong Dal",
+    "category": "Pulses & Dals",
+    "sector": "Restaurant",
+    "subSector": "Pulses",
+    "image": "https://drive.google.com/thumbnail?id=1zZnMSWPj5YZlFGEM28e6UHNLXjeC-vo4&sz=w400"
+  },
+  {
+    "name": "B Rajma",
+    "category": "Pulses & Dals",
+    "sector": "Restaurant",
+    "subSector": "Pulses",
+    "image": "https://drive.google.com/thumbnail?id=1S2csJIdP5epuuZPx1HQvqJjV1NQSllhi&sz=w400"
+  },
+  {
+    "name": "Jeera",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1yJZkWDjzZV_DD3Hb6N_fW2pylS6kK48O&sz=w400"
+  },
+  {
+    "name": "Sangari",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Regional Ingredients",
+    "image": "https://drive.google.com/thumbnail?id=1ChZxGaBlL9_X9Xwj6QXX-9KyQjNg1aHN&sz=w400"
+  },
+  {
+    "name": "Lobiya",
+    "category": "Pulses & Dals",
+    "sector": "Restaurant",
+    "subSector": "Pulses",
+    "image": "https://drive.google.com/thumbnail?id=1JGY9ureji3QmYUlPH2TOIoN37jpBK6ka&sz=w400"
+  },
+  {
+    "name": "Rajma",
+    "category": "Pulses & Dals",
+    "sector": "Restaurant",
+    "subSector": "Pulses",
+    "image": "https://drive.google.com/thumbnail?id=1AKcRkO-SBVPesT_19a2MVlFQDRd23Tlg&sz=w400"
+  },
+  {
+    "name": "Chilka Mong Dal",
+    "category": "Pulses & Dals",
+    "sector": "Restaurant",
+    "subSector": "Pulses",
+    "image": "https://drive.google.com/thumbnail?id=13ygGXco3UMaUgebnPNtGZ8M49cnqaJz4&sz=w400"
+  },
+  {
+    "name": "Rice Flour",
+    "category": "Rice & Flour",
+    "sector": "Bakery",
+    "subSector": "Flour",
+    "image": "https://drive.google.com/thumbnail?id=1XVdQ_r1Mm6W2o5KyKt85YyeiNCBSZCF-&sz=w400"
+  },
+  {
+    "name": "Little Millet",
+    "category": "Rice & Flour",
+    "sector": "Cafe",
+    "subSector": "Grains",
+    "image": "https://drive.google.com/thumbnail?id=1t0rKhw6WgYJXZKK1wVbqq3foqrjBG2H4&sz=w400"
+  },
+  {
+    "name": "Watermelon Seeds",
+    "category": "Seeds",
+    "sector": "Cafe",
+    "subSector": "Seeds",
+    "image": "https://drive.google.com/thumbnail?id=1SP5has45CEvSynvBANxnDqY1fi7Lc7Pz&sz=w400"
+  },
+  {
+    "name": "Jawari",
+    "category": "Rice & Flour",
+    "sector": "Restaurant",
+    "subSector": "Grains",
+    "image": "https://drive.google.com/thumbnail?id=15nm7sbnE4G7CHY4bos5Cg5roMfe3qE_I&sz=w400"
+  },
+  {
+    "name": "Idly Rava",
+    "category": "Rice & Flour",
+    "sector": "Restaurant",
+    "subSector": "Rice Products",
+    "image": "https://drive.google.com/thumbnail?id=19z2BGFRWTlSxBO5OxwOOFq3HusYm0Vt5&sz=w400"
+  },
+  {
+    "name": "Ragi Whole",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Grains",
+    "image": "https://drive.google.com/thumbnail?id=1uE8Te3lxJkaB8fQ9g0-lLMK2YS0KUL1v&sz=w400"
+  },
+  {
+    "name": "Ragi Atta",
+    "category": "Rice & Flour",
+    "sector": "Bakery",
+    "subSector": "Flour",
+    "image": "https://drive.google.com/thumbnail?id=1BbMm-Ca_tONDWWbSPH8WxzSg1c-hX52W&sz=w400"
+  },
+  {
+    "name": "Quinoa",
+    "category": "Rice & Flour",
+    "sector": "Cafe",
+    "subSector": "Grains",
+    "image": "https://drive.google.com/thumbnail?id=1Bl3-4Oy_XTdEVqzOoaBWu_MoxXwrtBcj&sz=w400"
+  },
+  {
+    "name": "Shah Jeera",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1BSEEooFzEyIYT38xB1W0xhT-Agtl8vGk&sz=w400"
+  },
+  {
+    "name": "Dhania",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1cGsxJeAb63pLowdzSqwW8CqMYqH0McKi&sz=w400"
+  },
+  {
+    "name": "Poha",
+    "category": "Rice & Flour",
+    "sector": "Restaurant",
+    "subSector": "Rice Products",
+    "image": "https://drive.google.com/thumbnail?id=1iN0lls42ecRoc-bg8RyZUYZtMEw1SApD&sz=w400"
+  },
+  {
+    "name": "Sabudana",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Starches",
+    "image": "https://drive.google.com/thumbnail?id=1Fkj8k0TlW6-xOWae1QOgMmy5t0YqV2Fc&sz=w400"
+  },
+  {
+    "name": "Pumkin Seeds",
+    "category": "Seeds",
+    "sector": "Cafe",
+    "subSector": "Seeds",
+    "image": "https://drive.google.com/thumbnail?id=1DEHtdD5IYbMpvhh47yF4ARO_vn0LkcLi&sz=w400"
+  },
+  {
+    "name": "Clove",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1swJ7tZzp4nGn_eUMvUu0v5k_f70OXLIp&sz=w400"
+  },
+  {
+    "name": "Idly Rice",
+    "category": "Rice & Flour",
+    "sector": "Restaurant",
+    "subSector": "Rice",
+    "image": "https://drive.google.com/thumbnail?id=1RpoST6FKlexoUZmF6gmgS557RnOLrWBM&sz=w400"
+  },
+  {
+    "name": "Monin Coconut",
+    "category": "Others",
+    "sector": "Cafe",
+    "subSector": "Syrups",
+    "image": "https://drive.google.com/thumbnail?id=1Rmtp0ouuaLexVNHn6ug6qFG7ECN4Vqx-&sz=w400"
+  },
+  {
+    "name": "Horlicks",
+    "category": "Tea & Coffee",
+    "sector": "Canteen",
+    "subSector": "Beverages",
+    "image": "https://drive.google.com/thumbnail?id=1NNTTBCd4dzpe8IbDEuUhXrcrYVi5enI4&sz=w400"
+  },
+  {
+    "name": "MDH Deggi Mirchi",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Masalas",
+    "image": "https://drive.google.com/thumbnail?id=1nmyR46FOewAvirtqZRLWNyAVEau-TmKs&sz=w400"
+  },
+  {
+    "name": "Badsha Fish Masala",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Masalas",
+    "image": "https://drive.google.com/thumbnail?id=1Sc_KWv3RmuHHfQYOKA33-xQVMVKN_jKC&sz=w400"
+  },
+  {
+    "name": "Chhole Masala",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Masalas",
+    "image": "https://drive.google.com/thumbnail?id=1KhII3BF9b48UNmpKOlybyXqNoTWhthVU&sz=w400"
+  },
+  {
+    "name": "MDH Chicken Masala",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Masalas",
+    "image": "https://drive.google.com/thumbnail?id=100r3icPyx2WWa61yxi839ZJbzgmOrF5v&sz=w400"
+  },
+  {
+    "name": "White Pepper Powder",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1Yr_hTbdZuOJXk9BpJW22go90t4SV3UbY&sz=w400"
+  },
+  {
+    "name": "Red Label",
+    "category": "Others",
+    "sector": "Canteen",
+    "subSector": "Beverages",
+    "image": "https://drive.google.com/thumbnail?id=1f2NINW_1V5CX9vqihoISzEwbxQ8k0GNK&sz=w400"
+  },
+  {
+    "name": "Everest Sambhar Masala",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Masalas",
+    "image": "https://drive.google.com/thumbnail?id=1qtxPQ9j8OTBhfAZRClPP8U-yMH2w-8d3&sz=w400"
+  },
+  {
+    "name": "Phav Bhaji Masala",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Masalas",
+    "image": "https://drive.google.com/thumbnail?id=1QIcR8_TSvEq6HT17K4VkxPhXzPEu-Nd1&sz=w400"
+  },
+  {
+    "name": "Jaljeera",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Beverage Mix",
+    "image": "https://drive.google.com/thumbnail?id=1HfxRxJFS1zzHrUCZf6NU4QtAnrwgCCeG&sz=w400"
+  },
+  {
+    "name": "Pav Bhachi Masala",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spice Blend",
+    "image": "https://drive.google.com/thumbnail?id=1k04OlnQnHc_K53PF82bpoVhiOQfRA0Nb&sz=w400"
+  },
+  {
+    "name": "Dry Ginger Powder",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1Kt7caQb6B7B30k5ehHQOOoD0XNy9qTA9&sz=w400"
+  },
+  {
+    "name": "Tomato Paste",
+    "category": "Sauces & Pickles",
+    "sector": "Restaurant",
+    "subSector": "Ingredient Paste",
+    "image": "https://drive.google.com/thumbnail?id=16RGlDdj3JXp_mbgKqj0VlUsF_HKg25aF&sz=w400"
+  },
+  {
+    "name": "Button Mashroom",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Vegetables",
+    "image": "https://drive.google.com/thumbnail?id=1MX1cX9oqi2fw_Fu5peF59lGM4P5AbEba&sz=w400"
+  },
+  {
+    "name": "Coconut Oil",
+    "category": "Oils & Ghee",
+    "sector": "Restaurant",
+    "subSector": "Oils",
+    "image": "https://drive.google.com/thumbnail?id=1cf5i_Ey-V8hn9nN9DdgylzK7GDXcMSeX&sz=w400"
+  },
+  {
+    "name": "Red Cherry",
+    "category": "Others",
+    "sector": "Cafe",
+    "subSector": "Garnish/Topping",
+    "image": "https://drive.google.com/thumbnail?id=1_7vfqne3XlnSRts9vwhG0kSnjEHkmPXg&sz=w400"
+  },
+  {
+    "name": "Roofza",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Beverage Concentrate",
+    "image": "https://drive.google.com/thumbnail?id=1H4KlnuJzuQo2N8Rpi-CC_MFNR7TzoSWQ&sz=w400"
+  },
+  {
+    "name": "Tomato Puree",
+    "category": "Sauces & Pickles",
+    "sector": "Restaurant",
+    "subSector": "Ingredient Paste",
+    "image": "https://drive.google.com/thumbnail?id=1_cls-yt2wG_MvyMWzDEM33zYi1u9ljlz&sz=w400"
+  },
+  {
+    "name": "Sarsu ka saag",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Cuisine Specific Paste",
+    "image": "https://drive.google.com/thumbnail?id=1tWns6LIGTU7yyL3DhvEXxqnouhzJ21ex&sz=w400"
+  },
+  {
+    "name": "Jalapeno Slice",
+    "category": "Sauces & Pickles",
+    "sector": "Restaurant",
+    "subSector": "Garnish/Topping",
+    "image": "https://drive.google.com/thumbnail?id=1_pU7CE0Ir9V4Kkmq4xu-VPARGKhZ6zhf&sz=w400"
+  },
+  {
+    "name": "Multi Purpose Olive Oil",
+    "category": "Oils & Ghee",
+    "sector": "Restaurant",
+    "subSector": "Oils",
+    "image": "https://drive.google.com/thumbnail?id=152nYRUszBbtdjyu5-jBB7NNapPqIpGAs&sz=w400"
+  },
+  {
+    "name": "Telgu Non Veg C masala",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spice Blend",
+    "image": "https://drive.google.com/thumbnail?id=1eMglUUg-Rct0En1bhrg1pDygFMVnMRKP&sz=w400"
+  },
+  {
+    "name": "Telgu Pulhera Paste",
+    "category": "Sauces & Pickles",
+    "sector": "Restaurant",
+    "subSector": "Cuisine Specific Paste",
+    "image": "https://drive.google.com/thumbnail?id=1_vErFa0mnlhp4_xg9xpf7XR9Rcc05vIG&sz=w400"
+  },
+  {
+    "name": "Green Curryb Paste",
+    "category": "Sauces & Pickles",
+    "sector": "Restaurant",
+    "subSector": "Cuisine Specific Paste",
+    "image": "https://drive.google.com/thumbnail?id=1OnjLqHXfHa22rNpavjrKn7Kkxxf6L8Us&sz=w400"
+  },
+  {
+    "name": "Soup Paste",
+    "category": "Sauces & Pickles",
+    "sector": "Restaurant",
+    "subSector": "Soup Base",
+    "image": "https://drive.google.com/thumbnail?id=134i2YtzClh1TQpuapncbNpgAHrwdi7Pl&sz=w400"
+  },
+  {
+    "name": "Toor Dal",
+    "category": "Pulses & Dals",
+    "sector": "Mess",
+    "subSector": "Pulses",
+    "image": "https://drive.google.com/thumbnail?id=1tIoSqUI3rc2mJ0jCr5LnQ-FL8vLhKq2r&sz=w400"
+  },
+  {
+    "name": "Phutana Dal",
+    "category": "Pulses & Dals",
+    "sector": "Restaurant",
+    "subSector": "Pulses",
+    "image": "https://drive.google.com/thumbnail?id=1AALCtyv9hri3_RPWJUAvGWjoCexA828j&sz=w400"
+  },
+  {
+    "name": "Monin",
+    "category": "Others",
+    "sector": "Cafe",
+    "subSector": "Syrups/Flavorings",
+    "image": "https://drive.google.com/thumbnail?id=12scO6rl28yeUcRxrL3GeJ-PkxWrXE341&sz=w400"
+  },
+  {
+    "name": "Black Olives",
+    "category": "Oils & Ghee",
+    "sector": "Restaurant",
+    "subSector": "Garnish/Topping",
+    "image": "https://drive.google.com/thumbnail?id=1gtMp1zDp1hTgVHRrlQJ0Rim5oyKfZxhW&sz=w400"
+  },
+  {
+    "name": "Olives",
+    "category": "Oils & Ghee",
+    "sector": "Restaurant",
+    "subSector": "Garnish/Topping",
+    "image": "https://drive.google.com/thumbnail?id=1GIsHomSDvhF34SOnnktiqv7UvdxJYWjP&sz=w400"
+  },
+  {
+    "name": "Syrup Strawberry Flavour",
+    "category": "Beverages & Syrups",
+    "sector": "Cafe",
+    "subSector": "Syrups/Flavorings",
+    "image": "https://drive.google.com/thumbnail?id=1OGVWEPzmswdqsPybQxupftG5aXKUv9MN&sz=w400"
+  },
+  {
+    "name": "Syrup Chocolate Flavour",
+    "category": "Beverages & Syrups",
+    "sector": "Cafe",
+    "subSector": "Syrups/Flavorings",
+    "image": "https://drive.google.com/thumbnail?id=1VksRJD9URlEQpwR94xV55sWsRjbVCuUI&sz=w400"
+  },
+  {
+    "name": "Salad Oil",
+    "category": "Oils & Ghee",
+    "sector": "Restaurant",
+    "subSector": "Oils",
+    "image": "https://drive.google.com/thumbnail?id=1RTX0IVspG5qLYs2QXUD8DuWwG7drM5zz&sz=w400"
+  },
+  {
+    "name": "Black Vinegar",
+    "category": "Sauces & Pickles",
+    "sector": "Restaurant",
+    "subSector": "Condiments",
+    "image": "https://drive.google.com/thumbnail?id=1t3RP0VwbzLsJq_YbczHwvxe0G8Ioevd8&sz=w400"
+  },
+  {
+    "name": "Synthetic Vinegar",
+    "category": "Sauces & Pickles",
+    "sector": "Restaurant",
+    "subSector": "Condiments",
+    "image": "https://drive.google.com/thumbnail?id=11GbD9TOVdCdd-o6HcOgYLuIqHbTRRQuM&sz=w400"
+  },
+  {
+    "name": "PIRI PIRI",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Spice Blend",
+    "image": "https://drive.google.com/thumbnail?id=18l2bjmH0bDY9g_dLw2laQSpHIUzNEdOd&sz=w400"
+  },
+  {
+    "name": "Jaljira Podwer",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Beverage Mix",
+    "image": "https://drive.google.com/thumbnail?id=1lkQWRSocjS9u4ys8vMxwI_MzxsDb8J7z&sz=w400"
+  },
+  {
+    "name": "Gram Masala",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spice Blend",
+    "image": "https://drive.google.com/thumbnail?id=1l_QLZ7b1AB_efzznRl2m5GpeEGqsfs6m&sz=w400"
+  },
+  {
+    "name": "Swastic Ghee",
+    "category": "Oils & Ghee",
+    "sector": "Restaurant",
+    "subSector": "Fats/Oils",
+    "image": "https://drive.google.com/thumbnail?id=1twllrMRs3nxjG6UaQLUpYOlKV6vMljAN&sz=w400"
+  },
+  {
+    "name": "Cumin Powder",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1bTPIsc_gurr2ljAMdkymBZHpUDu2ZMKF&sz=w400"
+  },
+  {
+    "name": "SRI Ramdev Atta",
+    "category": "Rice & Flour",
+    "sector": "Mess",
+    "subSector": "Flour",
+    "image": "https://drive.google.com/thumbnail?id=1L5MG5SLOYCJamhqc_-fl6aA5e7A_Db8W&sz=w400"
+  },
+  {
+    "name": "8 to 8 Sauce",
+    "category": "Sauces & Pickles",
+    "sector": "Restaurant",
+    "subSector": "Condiments",
+    "image": "https://drive.google.com/thumbnail?id=1MVB0ny-SmLefMG_yrABkWjjBfgTytjHp&sz=w400"
+  },
+  {
+    "name": "GC Culiary Sauce",
+    "category": "Sauces & Pickles",
+    "sector": "Restaurant",
+    "subSector": "Condiments",
+    "image": "https://drive.google.com/thumbnail?id=1tfrEEHbsqusw9Gu4OqqCm2pYuw8tUm2d&sz=w400"
+  },
+  {
+    "name": "Trust Sugar Sachet",
+    "category": "Others",
+    "sector": "Cafe",
+    "subSector": "Sweeteners",
+    "image": "https://drive.google.com/thumbnail?id=1wayJTQWeJI66lDxc01QoGMqkD5zUOHxm&sz=w400"
+  },
+  {
+    "name": "Panch Phoran",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spice Blend",
+    "image": "https://drive.google.com/thumbnail?id=1lGwxxBwGfFn6ojXtzobAEwNfZ2J4Ziw_&sz=w400"
+  },
+  {
+    "name": "Shahi Jeera",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1p2kOJCVdW3HpB4cUv9wBfqVZzEVYrbxu&sz=w400"
+  },
+  {
+    "name": "Flex Seed",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Nuts/Seeds",
+    "image": "https://drive.google.com/thumbnail?id=19Lquhr-M1XPuLAIMKfPcyexq4eTQ8H0e&sz=w400"
+  },
+  {
+    "name": "Black Mustard Seed",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=19EKJCR76QjBPvaik1Gpy9H0d9KSJCMi1&sz=w400"
+  },
+  {
+    "name": "Premium Magaj",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Nuts/Seeds",
+    "image": "https://drive.google.com/thumbnail?id=1DVX-IbP7Wi_Fr7NHnMT1X_vq5VUipZL7&sz=w400"
+  },
+  {
+    "name": "Basmati Rice 30kg",
+    "category": "Rice & Flour",
+    "sector": "Mess",
+    "subSector": "Grains",
+    "image": "https://drive.google.com/thumbnail?id=1IPtX8aKFtTheq67pxW13RzRiWIIz-Pvx&sz=w400"
+  },
+  {
+    "name": "Hoisin Sauce 240g",
+    "category": "Sauces & Pickles",
+    "sector": "Restaurant",
+    "subSector": "Condiments",
+    "image": "https://drive.google.com/thumbnail?id=1UFpR3MsS9KoPcy2HB2tqWeFMhG7wiB2Y&sz=w400"
+  },
+  {
+    "name": "Jawari Atta",
+    "category": "Rice & Flour",
+    "sector": "Mess",
+    "subSector": "Flour",
+    "image": "https://drive.google.com/thumbnail?id=1SKX18_Xa9O9eUuO7xwDrPMl4prpJm9TQ&sz=w400"
+  },
+  {
+    "name": "Kohinoor XXXL",
+    "category": "Others",
+    "sector": "Mess",
+    "subSector": "Grains",
+    "image": "https://drive.google.com/thumbnail?id=1Lr5_TaU51G_oYtx86BU5qpr5Ek1D83Bc&sz=w400"
+  },
+  {
+    "name": "Gold Drop Oil Tin 15L",
+    "category": "Oils & Ghee",
+    "sector": "Mess",
+    "subSector": "Oils",
+    "image": "https://drive.google.com/thumbnail?id=1RQ1rOshPeiY8OkEzRJMXpAjuOvPYeVbf&sz=w400"
+  },
+  {
+    "name": "Coco Mix Powder",
+    "category": "Spices & Masalas",
+    "sector": "Cafe",
+    "subSector": "Beverage Mix",
+    "image": "https://drive.google.com/thumbnail?id=1v3Qq_uOBLnRkBYmFshmJT841a7EXkdkT&sz=w400"
+  },
+  {
+    "name": "Durga Ghee",
+    "category": "Oils & Ghee",
+    "sector": "Restaurant",
+    "subSector": "Fats/Oils",
+    "image": "https://drive.google.com/thumbnail?id=1VXJ6QtS9bNRXh_mSAbmx-aJ6ZDLy5ocR&sz=w400"
+  },
+  {
+    "name": "Cling Flim 300mts",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "General",
+    "image": "https://drive.google.com/thumbnail?id=1UpYDTUY-Ec6kj6R7LfwsLet130TPulZe&sz=w400"
+  },
+  {
+    "name": "Soya Bari",
+    "category": "Others",
+    "sector": "Mess",
+    "subSector": "Protein Substitute",
+    "image": "https://drive.google.com/thumbnail?id=1QyZLkfalBo1WyHLqMdvN0GH1zcIre3kS&sz=w400"
+  },
+  {
+    "name": "Straberry Crush",
+    "category": "Sauces & Pickles",
+    "sector": "Cafe",
+    "subSector": "Fruit Crushes",
+    "image": "https://drive.google.com/thumbnail?id=1nbP98k8qEbQqOVMZr3L5FHhn8rdkb9xe&sz=w400"
+  },
+  {
+    "name": "Potato 2D",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Prepared Vegetables",
+    "image": "https://drive.google.com/thumbnail?id=1H67JLV_MscJdgfH0IzAVlLmnZVKroAbM&sz=w400"
+  },
+  {
+    "name": "VaraLaxmi Sabudana",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Staples",
+    "image": "https://drive.google.com/thumbnail?id=1ODqyOVQEDaBR5cyviZFm1fF0L1KdrLpU&sz=w400"
+  },
+  {
+    "name": "Sri Lal Mirch Powder",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1L3jshpFsifeAkbsCJ7-QXLlqWtXOY6gK&sz=w400"
+  },
+  {
+    "name": "3 Mango Chilli Powder",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1HZRp7cJ4q2jSkNCZxMdfo7DHQkY4kE1q&sz=w400"
+  },
+  {
+    "name": "Corn Floor",
+    "category": "Rice & Flour",
+    "sector": "Restaurant",
+    "subSector": "General",
+    "image": "https://drive.google.com/thumbnail?id=1M6KejhX22O_gjOj3q4I6BgNCf7T9nejh&sz=w400"
+  },
+  {
+    "name": "Everest Gram Masala",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spice Blends",
+    "image": "https://drive.google.com/thumbnail?id=1Dw1aPkRoVTJyo7TrKKq7iQLRbIM6uhqs&sz=w400"
+  },
+  {
+    "name": "Everest Meat Masala",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spice Blends",
+    "image": "https://drive.google.com/thumbnail?id=1G_c0k99Kn_6VXwodrWyX2qSdqW9cJFr8&sz=w400"
+  },
+  {
+    "name": "GC Whole Peeled Tomato Sauce",
+    "category": "Sauces & Pickles",
+    "sector": "Restaurant",
+    "subSector": "Canned Tomatoes",
+    "image": "https://drive.google.com/thumbnail?id=1fhWH3jaxwRtbZb5SJFg5-Kzu2LrNBQmy&sz=w400"
+  },
+  {
+    "name": "Puro Healthy Salt",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Seasoning",
+    "image": "https://drive.google.com/thumbnail?id=1V5UjbWSCP4zlqxeurhyoRC5Qt-5wIGtv&sz=w400"
+  },
+  {
+    "name": "Super Gram Masala Aachi",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spice Blends",
+    "image": "https://drive.google.com/thumbnail?id=1LMzE5EErejMm6i16utZlqYiKSclqtBr-&sz=w400"
+  },
+  {
+    "name": "MDH Sonth Powder",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1IL458X9Ej7kI1Omv9bQvkyEWN3YF4mQ_&sz=w400"
+  },
+  {
+    "name": "Tandoori Chicken Masala",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spice Blends",
+    "image": "https://drive.google.com/thumbnail?id=1iYMn2sXX4O8p7csgriRYheYawe1Cvf4f&sz=w400"
+  },
+  {
+    "name": "GC Button Mashroom",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Canned Vegetables",
+    "image": "https://drive.google.com/thumbnail?id=1L58SBq1jNAsG5VIfmN4FH__9is5MbHrZ&sz=w400"
+  },
+  {
+    "name": "GC Sweet Corn",
+    "category": "Rice & Flour",
+    "sector": "Restaurant",
+    "subSector": "Canned Vegetables",
+    "image": "https://drive.google.com/thumbnail?id=1TOg_5kb1yWUoonGc6wxBvfnlgvMJSSsT&sz=w400"
+  },
+  {
+    "name": "Hoisin Sauce 2.27kg",
+    "category": "Sauces & Pickles",
+    "sector": "Restaurant",
+    "subSector": "Asian Sauces",
+    "image": "https://drive.google.com/thumbnail?id=1XsgiL3WW7q405ne7S1RJUrYqzivaMdV_&sz=w400"
+  },
+  {
+    "name": "GC Sweet Corn Cream",
+    "category": "Rice & Flour",
+    "sector": "Restaurant",
+    "subSector": "Canned Vegetables",
+    "image": "https://drive.google.com/thumbnail?id=19-Wf8_8rfq8IXxxU8lrLlP045ZUPsvnh&sz=w400"
+  },
+  {
+    "name": "GC Baked Bins Sauce",
+    "category": "Sauces & Pickles",
+    "sector": "Restaurant",
+    "subSector": "General",
+    "image": "https://drive.google.com/thumbnail?id=1QZKTbwmj8Pc5CkdfbBnuCybHtbsu258I&sz=w400"
+  },
+  {
+    "name": "Fecan Nuts",
+    "category": "Others",
+    "sector": "Bakery",
+    "subSector": "Nuts",
+    "image": "https://drive.google.com/thumbnail?id=1bFFKqX5GwNYZ7UrSX14a4ACEeL-f3uFb&sz=w400"
+  },
+  {
+    "name": "Dry Figs",
+    "category": "Others",
+    "sector": "Bakery",
+    "subSector": "Dried Fruits",
+    "image": "https://drive.google.com/thumbnail?id=1cF2muHK71_tMBnm3ZKwg2499cqBG5zLs&sz=w400"
+  },
+  {
+    "name": "Methi Powder",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1P_uZ-2pSbDRgXKVAcOZ4dBqMuHvmuqox&sz=w400"
+  },
+  {
+    "name": "Chocos No 1",
+    "category": "Others",
+    "sector": "Canteen",
+    "subSector": "Cereals",
+    "image": "https://drive.google.com/thumbnail?id=1IkhCmowyQhED-T9wIF_kgVtifQadcX5d&sz=w400"
+  },
+  {
+    "name": "Chaat Masala Tata",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spice Blends",
+    "image": "https://drive.google.com/thumbnail?id=1baadbzpE9f9uun3ajI3OchTYeTu4PFBA&sz=w400"
+  },
+  {
+    "name": "Muglay Metha Athar",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Flavorings",
+    "image": "https://drive.google.com/thumbnail?id=1oAzY15vtOazjZM61mI2HboTu_T2mrH2Z&sz=w400"
+  },
+  {
+    "name": "Walnuts Kernels",
+    "category": "Others",
+    "sector": "Bakery",
+    "subSector": "Nuts",
+    "image": "https://drive.google.com/thumbnail?id=10KB-J5ok4mfjfSL7NfecYPZFVVj8-4Is&sz=w400"
+  },
+  {
+    "name": "Almonds California",
+    "category": "Others",
+    "sector": "Bakery",
+    "subSector": "Nuts",
+    "image": "https://drive.google.com/thumbnail?id=1PHY5nyYWlTzBUL0jrib1JrvMrTBS8Au7&sz=w400"
+  },
+  {
+    "name": "Khatta Metha",
+    "category": "Rice & Flour",
+    "sector": "Restaurant",
+    "subSector": "Snacks & Ingredients",
+    "image": "https://drive.google.com/thumbnail?id=1JOJJUGXyW6jWm2qkArsOCTBrnveDRX90&sz=w400"
+  },
+  {
+    "name": "Sweet Chilli Sauce",
+    "category": "Sauces & Pickles",
+    "sector": "Restaurant",
+    "subSector": "Sauces",
+    "image": "https://drive.google.com/thumbnail?id=1SbeXQQv5O9deH63UDpsdV_b9Kniby9DJ&sz=w400"
+  },
+  {
+    "name": "Swastic Vinegar",
+    "category": "Sauces & Pickles",
+    "sector": "Restaurant",
+    "subSector": "Condiments",
+    "image": "https://drive.google.com/thumbnail?id=1Elz32R5k0-u-7FX-VSn-oBKGtsmrC-m8&sz=w400"
+  },
+  {
+    "name": "Hoisin Sauce",
+    "category": "Sauces & Pickles",
+    "sector": "Restaurant",
+    "subSector": "Asian Sauces",
+    "image": "https://drive.google.com/thumbnail?id=12WPjny5LcUFfC2wmLi14YxGGMLhdqTRg&sz=w400"
+  },
+  {
+    "name": "French Fries 6mm",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Frozen Potatoes",
+    "image": "https://drive.google.com/thumbnail?id=1b3osFUN0qbTbPYhT2MZ44G2n0ydESm7x&sz=w400"
+  },
+  {
+    "name": "Kewal Spices",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Spices (General)",
+    "image": "https://drive.google.com/thumbnail?id=1MFEj68SvWgZ5raW5U8fM8JbroS-bZ4cs&sz=w400"
+  },
+  {
+    "name": "Amchur Powder",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1JU1NvhZAOTbW9C7YJsG3mfcLF5h9LM92&sz=w400"
+  },
+  {
+    "name": "Nacho Chips",
+    "category": "Others",
+    "sector": "Cafe",
+    "subSector": "Snacks",
+    "image": "https://drive.google.com/thumbnail?id=17J0fYVE-bNfCZ5wEopZR8R7FY2hj_jiL&sz=w400"
+  },
+  {
+    "name": "Chicken Biryani Masala",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spice Blends",
+    "image": "https://drive.google.com/thumbnail?id=1Yel3v0BiwkgtffduP8sxmVqiTjYrAMYH&sz=w400"
+  },
+  {
+    "name": "Curry Powder",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spice Blends",
+    "image": "https://drive.google.com/thumbnail?id=14u9So4kjdyUdrm8WJ_W9-MjvDsJSc77k&sz=w400"
+  },
+  {
+    "name": "Tea Masala",
+    "category": "Spices & Masalas",
+    "sector": "Cafe",
+    "subSector": "Spice Blends",
+    "image": "https://drive.google.com/thumbnail?id=134HCtfNRt6fvqedRMp_azZVgn2_UAnIN&sz=w400"
+  },
+  {
+    "name": "Premium Coconut Powder",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Baking & Cooking Ingredients",
+    "image": "https://drive.google.com/thumbnail?id=1Bqzlpsex4yIH2A6GELtQPJFd651CslvA&sz=w400"
+  },
+  {
+    "name": "Red Vine Vinegar",
+    "category": "Sauces & Pickles",
+    "sector": "Restaurant",
+    "subSector": "Condiments",
+    "image": "https://drive.google.com/thumbnail?id=1ELxNRUeGA4PdobFZc6nOSM9oEctvdkt7&sz=w400"
+  },
+  {
+    "name": "Fish Sauce",
+    "category": "Sauces & Pickles",
+    "sector": "Restaurant",
+    "subSector": "Asian Sauces",
+    "image": "https://drive.google.com/thumbnail?id=15hbwA8NuYgYhpTopH3p9kzFFGihSSAhK&sz=w400"
+  },
+  {
+    "name": "Premium Tata Tea",
+    "category": "Tea & Coffee",
+    "sector": "Cafe",
+    "subSector": "Beverages",
+    "image": "https://drive.google.com/thumbnail?id=1qlKTZqFwWViEnwUtInsWZrPqNTSmspq5&sz=w400"
+  },
+  {
+    "name": "Dry Dates",
+    "category": "Others",
+    "sector": "Bakery",
+    "subSector": "Dried Fruits",
+    "image": "https://drive.google.com/thumbnail?id=1GH2JCwMmu0iDqBf6SynoyEbGQulB7btX&sz=w400"
+  },
+  {
+    "name": "Reeta SouapNuts",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "General",
+    "image": "https://drive.google.com/thumbnail?id=1x3DMaskpuQ7xUKVa7VmmBJEWfdZPnKcW&sz=w400"
+  },
+  {
+    "name": "Chinnamon Stick Dalchini",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1INGXMzBMdwafVMvkHJsB90Sv9J3XjUFg&sz=w400"
+  },
+  {
+    "name": "Nuts & Seeds Crunch",
+    "category": "Spices & Masalas",
+    "sector": "Cafe",
+    "subSector": "Snacks",
+    "image": "https://drive.google.com/thumbnail?id=1lDrXQJ6UlMAh6YHiaD93HvLxXRpDh8M3&sz=w400"
+  },
+  {
+    "name": "Rush Elaichi",
+    "category": "Spices & Masalas",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1KmOqcJuID31O2BqG28XsmPUBy0K_1_VN&sz=w400"
+  },
+  {
+    "name": "Bru Green Label",
+    "category": "Tea & Coffee",
+    "sector": "Cafe",
+    "subSector": "Beverages",
+    "image": "https://drive.google.com/thumbnail?id=17IQUppk6YpXFyLOPc_odw13QcTijJo5c&sz=w400"
+  },
+  {
+    "name": "Iff Mango fLAVOUR",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "General",
+    "image": "https://drive.google.com/thumbnail?id=1eIm7PQm2gnEc44hicgMQ6yFYQBd84O_f&sz=w400"
+  },
+  {
+    "name": "Pakrika Pow",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "General",
+    "image": "https://drive.google.com/thumbnail?id=1D1I7yT_8dbGfTPJl1wswy9vWU7bwpuay&sz=w400"
+  },
+  {
+    "name": "Sugar Sachets",
+    "category": "Others",
+    "sector": "Cafe",
+    "subSector": "Sweeteners",
+    "image": "https://drive.google.com/thumbnail?id=1ijTkA9MNjmCvok2IYvcHnh2uCZbvgIpy&sz=w400"
+  },
+  {
+    "name": "Grb Ghee",
+    "category": "Oils & Ghee",
+    "sector": "Restaurant",
+    "subSector": "Cooking Fats",
+    "image": "https://drive.google.com/thumbnail?id=19mJ9a8VXawZPcaCMUl13rayESFqdMf0R&sz=w400"
+  },
+  {
+    "name": "Sweet Corn",
+    "category": "Rice & Flour",
+    "sector": "Restaurant",
+    "subSector": "Vegetables",
+    "image": "https://drive.google.com/thumbnail?id=1Ctz9lG_G73N9vPxRY23_XXK02JEec7j1&sz=w400"
+  },
+  {
+    "name": "Bansal Soya",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Protein",
+    "image": "https://drive.google.com/thumbnail?id=1GM1bjJzWvyNihmb5sR425fPfmoNGiJvy&sz=w400"
+  },
+  {
+    "name": "Kings Mustard Oil",
+    "category": "Oils & Ghee",
+    "sector": "Restaurant",
+    "subSector": "Cooking Oil",
+    "image": "https://drive.google.com/thumbnail?id=1BeUMuqZ0NXnOyyyhrSJDanW08ETMRKP5&sz=w400"
+  },
+  {
+    "name": "Del Monte Tomato Ketcheup",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Condiments",
+    "image": "https://drive.google.com/thumbnail?id=1mpPnsJEiSApnUUKT0igmDj_rCj0RHrPn&sz=w400"
+  },
+  {
+    "name": "JIT Polish and Dal",
+    "category": "Pulses & Dals",
+    "sector": "Restaurant",
+    "subSector": "Pulses",
+    "image": "https://drive.google.com/thumbnail?id=1DLVIqa49u5Qk2ant8J86cb2JrqgyoUAO&sz=w400"
+  },
+  {
+    "name": "Instant Hyderation Coconut",
+    "category": "Others",
+    "sector": "Bakery",
+    "subSector": "Baking Ingredient",
+    "image": "https://drive.google.com/thumbnail?id=1gBusQ39LUS5cF36YqDstowEXrGxxJrll&sz=w400"
+  },
+  {
+    "name": "Kulthi",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Pulses",
+    "image": "https://drive.google.com/thumbnail?id=1T5H6U549mLeBfzaO-a7mYMolFGhG4mHZ&sz=w400"
+  },
+  {
+    "name": "S UDAD",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Pulses",
+    "image": "https://drive.google.com/thumbnail?id=1NUf07JyBvUWhnbiSclzqqnRkMZBjMcDm&sz=w400"
+  },
+  {
+    "name": "Udad Dal",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Pulses",
+    "image": "https://drive.google.com/thumbnail?id=1oJLtGSadptZwa6IGJgc_tnSv9JoSghDj&sz=w400"
+  },
+  {
+    "name": "Jatamansi, Sangri",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "General",
+    "image": "https://drive.google.com/thumbnail?id=1MelZzNqLndWGD822GjhOxQh9kdIesTDC&sz=w400"
+  },
+  {
+    "name": "Salted Peanuts",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Snacks",
+    "image": "https://drive.google.com/thumbnail?id=1v90GlIk4uY_19QcrlSFi9Fp7oJOkIGKm&sz=w400"
+  },
+  {
+    "name": "Dried Pineapple Coin",
+    "category": "Others",
+    "sector": "Bakery",
+    "subSector": "Dried Fruit",
+    "image": "https://drive.google.com/thumbnail?id=1RCRZK0ZtluE4RYPKU2Miee6smggxL6ZP&sz=w400"
+  },
+  {
+    "name": "Onion Flakes",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Dehydrated Vegetables",
+    "image": "https://drive.google.com/thumbnail?id=169U4vuv8KX_VcP0ejlGoyS7Ye49AEYz6&sz=w400"
+  },
+  {
+    "name": "Mishri Sugar Balls",
+    "category": "Others",
+    "sector": "Cafe",
+    "subSector": "Sweeteners",
+    "image": "https://drive.google.com/thumbnail?id=1GIGZJPr2hccR4dYfe6ZVAvv6NTlVyAwE&sz=w400"
+  },
+  {
+    "name": "Angel Dry Yeast",
+    "category": "Others",
+    "sector": "Bakery",
+    "subSector": "Baking Ingredient",
+    "image": "https://drive.google.com/thumbnail?id=1hPy-A1FOXa6uY8-XkJQbNb9illJ4yoK-&sz=w400"
+  },
+  {
+    "name": "Punjabi Rice Papad",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Accompaniments",
+    "image": "https://drive.google.com/thumbnail?id=1o2kDcSkHHN8-8Br83lo-PuN5ZXMMwdjx&sz=w400"
+  },
+  {
+    "name": "Veeba Tomato Ketchup",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Condiments",
+    "image": "https://drive.google.com/thumbnail?id=16woNf9ASDTTHZ_nrRqgysmfJL4aoEdjv&sz=w400"
+  },
+  {
+    "name": "Amul Butter",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Dairy",
+    "image": "https://drive.google.com/thumbnail?id=1nYSxLHBVu_bEM_tYc5CmPUggNmu9FAWH&sz=w400"
+  },
+  {
+    "name": "Mango Crush",
+    "category": "Others",
+    "sector": "Cafe",
+    "subSector": "Beverage Base",
+    "image": "https://drive.google.com/thumbnail?id=1-18Is6YzXCuXBxnKQG_edkSisI6MDNdb&sz=w400"
+  },
+  {
+    "name": "Malas Orange Crush",
+    "category": "Others",
+    "sector": "Cafe",
+    "subSector": "Beverage Base",
+    "image": "https://drive.google.com/thumbnail?id=1zZTIQr2duSYRnkiYSaupwBuUpB3ZnEAu&sz=w400"
+  },
+  {
+    "name": "GC Mango Pulp",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Fruit Pulp",
+    "image": "https://drive.google.com/thumbnail?id=1Jrlv_wF-lbcENEkfIMuYg8Gtu8lguJfJ&sz=w400"
+  },
+  {
+    "name": "Try Me Garlic Papad",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Accompaniments",
+    "image": "https://drive.google.com/thumbnail?id=1kR6Cah-HkLqtERPXcSIiFjoaeHoASnhy&sz=w400"
+  },
+  {
+    "name": "999 Food Colour Powder",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Food Additive",
+    "image": "https://drive.google.com/thumbnail?id=1BZDKy6APRK_KzHejDEXgNHeDKsr_NVaC&sz=w400"
+  },
+  {
+    "name": "Kesari Rava",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Grains",
+    "image": "https://drive.google.com/thumbnail?id=1eTNiH07RxfPCfdbmx1p7WQ8jGvJRJyPL&sz=w400"
+  },
+  {
+    "name": "Knorr Sauce Powder",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Sauce Mix",
+    "image": "https://drive.google.com/thumbnail?id=13kxfemynfEwcaNjkbu8wBKmuJRSM4SSR&sz=w400"
+  },
+  {
+    "name": "Nieu Eggless Mayonnaise",
+    "category": "Others",
+    "sector": "Cafe",
+    "subSector": "Condiments",
+    "image": "https://drive.google.com/thumbnail?id=1HjSzPuePwzBN5GRU8Rj_CtPOo9VzFeNu&sz=w400"
+  },
+  {
+    "name": "Monin Serbut",
+    "category": "Others",
+    "sector": "Cafe",
+    "subSector": "Syrups",
+    "image": "https://drive.google.com/thumbnail?id=14717901N-1ajOG61KvlAose5gaNFLCrk&sz=w400"
+  },
+  {
+    "name": "Capsico Pepper",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1_oUyQOIP3VD_Pn02wkUz30t3aJIn-t4n&sz=w400"
+  },
+  {
+    "name": "Monin Vanila Syrup",
+    "category": "Others",
+    "sector": "Cafe",
+    "subSector": "Syrups",
+    "image": "https://drive.google.com/thumbnail?id=1p-9iNRjRURUPX8NltSkIk6J64ijevRsm&sz=w400"
+  },
+  {
+    "name": "Swastik Hing",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Spices",
+    "image": "https://drive.google.com/thumbnail?id=1lw86rNjcm2j3raMbx9PdEzaNu8u5CO-f&sz=w400"
+  },
+  {
+    "name": "Trishul Food Colour",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Food Additive",
+    "image": "https://drive.google.com/thumbnail?id=1iHQDUSvzqspfyDvOUNVXIRJGrIxRflwb&sz=w400"
+  },
+  {
+    "name": "Disco Papad",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Accompaniments",
+    "image": "https://drive.google.com/thumbnail?id=1DAV4lrSQ80PLQOdsyAIVlVlxhhG3twA_&sz=w400"
+  },
+  {
+    "name": "Bikaner Bhujeya",
+    "category": "Others",
+    "sector": "Restaurant",
+    "subSector": "Snacks",
+    "image": "https://drive.google.com/thumbnail?id=19Tj97c3dZRl0nchbmJWW5DBhcB-3yOgM&sz=w400"
+  }
+]

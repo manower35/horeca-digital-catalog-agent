@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+img_cache/
+faiss_index/
+catalog.db
+images/
+.gemini/
