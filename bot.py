@@ -33,6 +33,7 @@ IMG_CACHE = Path(__file__).parent / "img_cache"
 IMG_CACHE.mkdir(exist_ok=True)
 ITEMS_PER_PAGE = 15
 IMG_SIZE_MODE = "w400" # Faster download for mobile
+BRAND_NAME = "HoReCa XYZ Company"
 
 # Configure Gemini
 if GEMINI_KEY:
@@ -419,7 +420,7 @@ async def start(update: Update, ctx: ContextTypes.DEFAULT_TYPE):
     ]
     welcome = (
         "━━━━━━━━━━━━━━━━━━━━\n"
-        "🏨 *SRI COMPANY, BEGUM BAZAR*\n"
+        f"🏨 *{BRAND_NAME}*\n"
         "━━━━━━━━━━━━━━━━━━━━\n\n"
         "👋 *Welcome to our AI Digital Catalog!*\n\n"
         "Type a product name or use the buttons below to browse."

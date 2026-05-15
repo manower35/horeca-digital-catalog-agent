@@ -5,7 +5,7 @@
 ---
 
 ## 🏗️ PROJECT OVERVIEW: HORECA DIGITAL CATALOG AGENT
-A specialized, 2-page technical resume detailing the end-to-end development of a state-of-the-art AI Catalog Agent designed for the wholesale distribution industry (Sri Company, Begum Bazar).
+A specialized, 2-page technical resume detailing the end-to-end development of a state-of-the-art AI Catalog Agent designed for the wholesale distribution industry.
 
 ---
 

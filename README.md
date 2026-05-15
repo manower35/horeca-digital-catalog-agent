@@ -61,4 +61,4 @@ An AI-powered Telegram bot designed for wholesale distributors and Horeca (Hotel
 Contributions are welcome! Feel free to open an issue or submit a pull request.
 
 ---
-*Created with ❤️ for Sri Company, Begum Bazar.*
+*Created with ❤️ for the Horeca Industry.*
